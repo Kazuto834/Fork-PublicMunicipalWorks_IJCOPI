@@ -7,14 +7,12 @@ Conference on Ontologies and Knowledge Graphs (ICOKG 2026)**, prepared for the s
 - **Map → <https://gabrielhuav.github.io/PublicMunicipalWorks_IJCOPI/>**
 - **Queries → <https://gabrielhuav.github.io/PublicMunicipalWorks_IJCOPI/consultas.html>**
 
-## Word manuscript
+## Journal submission
 
-The current review manuscript and its frozen comparison base are in
-[`paper/ijcopi/`](paper/ijcopi/README.md). The current version is
-[`Paper37_IJCOPI_v1_extendida.docx`](paper/ijcopi/Paper37_IJCOPI_v1_extendida.docx).
-These Word files travel with a Git clone. The current revision is replayed by
-`paper/ijcopi/revisar_v1.py`; the historical generator remains in the original
-`PublicMunicipalWorks_DWH` project, on branch `ijcopi-obras`. They are not part of the Pages site.
+The extended manuscript (ICOKG 2026 paper 37) was submitted to IJCOPI for double-blind review
+on **27 November 2026**. See the [v12 submission record](paper/ijcopi/envios/2026-11-27_v12/README.md).
+The [manuscript history](paper/ijcopi/README.md) retains the v0 comparison base and the historical
+v1 Word draft and its regeneration instructions. These materials are not part of the Pages site.
 
 The conference version is unchanged in
 [`gabrielhuav/PublicMunicipalWorks_DWH`](https://github.com/gabrielhuav/PublicMunicipalWorks_DWH), with its

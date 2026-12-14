@@ -1,0 +1,364 @@
+{
+  "version_esquema": 1,
+  "revision": "20261114",
+  "alcance": "Registros, evidencias JSON/JSONL y descargas ZIP/CSV verificadas; sin perfil ni capturas JPG",
+  "archivos": [
+    {
+      "ruta": "busqueda_capturas_20261115.csv",
+      "bytes": 1213,
+      "sha256": "9dc56f8bc9e5310c36937e8ba5072edc28683038a6fd3d1486df9458e26ad48b"
+    },
+    {
+      "ruta": "busqueda_capturas_20261115.json",
+      "bytes": 6045,
+      "sha256": "e193b2776b584355531360976c67bbc52aba0253208e952a84d7e5cddb0220b0"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/busqueda_otras_capturas_20261115.json",
+      "bytes": 6045,
+      "sha256": "e193b2776b584355531360976c67bbc52aba0253208e952a84d7e5cddb0220b0"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/calendario_coneval_recurso_revision_actual.json",
+      "bytes": 959,
+      "sha256": "1c74e6553b874917a1ce877b4695378958957bb9e9a7f267289c1241fc94b33e"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/calendario_shcp_ef2022_revision_actual.json",
+      "bytes": 1033,
+      "sha256": "ba04e6d299d51b7d0a033f0ada025b09b2a6367a0a9034d1b5c72627da50dedf"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/calendario_shcp_ef2023_revision_actual.json",
+      "bytes": 884,
+      "sha256": "afdf6f780e3f6490653daef78fc86266ee0bd068adf48a1c25c6b3710ab194c1"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/calendario_shcp_ef2024_revision_actual.json",
+      "bytes": 2673,
+      "sha256": "38aaad4c773fe1e4c10c073a6dff48bd3f6e4a2df63f147a476a1fc4abdca5be"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/calendario_shcp_ef2025_revision_actual.json",
+      "bytes": 884,
+      "sha256": "cd1a9aa89b29f459c56f7cd4442c74ca88c58ef66c2045d3a67759ee2a10657d"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/cngmd_guardado_503.json",
+      "bytes": 804,
+      "sha256": "0718fa079cedb4744a8b2c0aa0652f53738ee392369cf1dd8dd89bbfc9e9212f"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/coneval_dataset_replay.json",
+      "bytes": 6793,
+      "sha256": "c474a9e94b44c4cfc5d7b053062a4b154bdbef93e3bf31223c05006df19f62e4"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/coneval_irs2020_descarga_segunda_revision.json",
+      "bytes": 615,
+      "sha256": "d29f6f4f5dc21704947c49c6f68cd4f7791b2d90699b14a0ccaf4a4d7627c491"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/coneval_irs2020_replay.json",
+      "bytes": 519,
+      "sha256": "e797bc1d9c44e6b87a4288e62cd529a3f1c08706c4010a981185d4b2c9f03fa6"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/coneval_recurso_replay.json",
+      "bytes": 2648,
+      "sha256": "7b2ad81231c193f5b07cc93e8775cc1f001753bab35d4d62c672797c7a99b285"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/descargas/coneval_irs2020_20250515.csv",
+      "bytes": 428572,
+      "sha256": "0103c1856ec61d9148e1f995b9f4cfebf27c7963749999a9a437e4b4d80491b1"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/descargas/contrata_publica_cngmd2023_csv.zip",
+      "bytes": 3746888,
+      "sha256": "75ebca7c91196ef440749e072dd7a4a6b4b00cbbc1265d3d268870c845d333e7"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/descargas/irs_municipal_2020.csv",
+      "bytes": 428572,
+      "sha256": "0103c1856ec61d9148e1f995b9f4cfebf27c7963749999a9a437e4b4d80491b1"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/inegi_cngmd2023_descarga_segunda_revision.json",
+      "bytes": 669,
+      "sha256": "dea92603e5a031f735df4fbb6d21761a96ef44fe4fd1d00eac015290261809c2"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/inegi_cngmd2023_replay.json",
+      "bytes": 565,
+      "sha256": "0cd449b66f6f54a87e54d7d2fe2c8563143ee5d176c7084a5d5ff7b6229d9c22"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/inegi_cngmd_programa_existente_replay.json",
+      "bytes": 423,
+      "sha256": "8ae94b4e0b07f6af14399636931301e40e7310a714cb5cf39439ce55d143d71f"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/inegi_contenido_cargado.json",
+      "bytes": 1946,
+      "sha256": "cef7f6288ef7dbafb0ac56e871633699d90cbd0ea7034d0600522d51003c8dca"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/inegi_iter2020_descarga_existente_descarga_segunda_revision.json",
+      "bytes": 997,
+      "sha256": "5bf6ec6e87dcdc23e1255c7b2bdebddd632c7765f2d102fceed0b6e995bf4fee"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/inegi_iter2020_descarga_existente_http_20261115.json",
+      "bytes": 1924,
+      "sha256": "9ace5cc74183d67d4c6ceb1e7881ce3c5d08b30f943d62305d016583cfea932d"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/inegi_iter2020_descarga_existente_replay.json",
+      "bytes": 545,
+      "sha256": "7051a7fd80a33b50446d0379e42b2b57a1b5762642b6d59ab590053b2ea932e6"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/inegi_iter2020_descarga_existente_tercera_revision.json",
+      "bytes": 933,
+      "sha256": "ded4cf12bdc5852de9fe25d0a3a58e74710c92b58597ae24da3d33cc1f0d0bbe"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/inegi_iter2020_programa_existente_replay.json",
+      "bytes": 357,
+      "sha256": "ad63514e2839e2fc214afe0b9874ecdc34d42ea10a993141a7f65cd7a8b97b30"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/my_web_archives_comprobacion.json",
+      "bytes": 377,
+      "sha256": "261ca083b1ed73721e0bbc1a68c69ca4e22980a8161e6db1011bb3ef21e53994"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/observaciones.jsonl",
+      "bytes": 80427,
+      "sha256": "8de7906d3ed58512e25417c50ec4fcd2c73f294a57183e2f2be6499d454accfe"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/reconsulta_pendientes_20261116T041303Z.json",
+      "bytes": 7098,
+      "sha256": "3f6ad55c2302253feed1852d04796ba12774a2745ffb92cd56591e43e15e4377"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_csv_20250515_recibo_local.json",
+      "bytes": 1799,
+      "sha256": "ab87ff45b01279d3d870a22982ba35443e4910cc1786cc7ca448beeb4c2c04f7"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_csv_alternativa_20261116T050931Z.json",
+      "bytes": 2281,
+      "sha256": "486f3a2e836207bf11f436cb80beed9adf8a49f6fc0f550127741db45583f94d"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_recurso_20250516_fragmento.html",
+      "bytes": 14360,
+      "sha256": "74366b62919a4c6eb0c1cf6a59028aaa7021e779fd085122526d084b4dd5d50c"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_recurso_20250516_observacion.json",
+      "bytes": 1285,
+      "sha256": "1dfad3251b83604c964ce83b743d49d8d6291f643d5b82708937c34540c12290"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_recurso_20250516_texto.txt",
+      "bytes": 1179,
+      "sha256": "734873a82253584d9a2f22e93df8a350853a92cc3dd74ec29dae74e87c583349"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_recurso_20250516_visual.jpg",
+      "bytes": 97305,
+      "sha256": "10da1951ec85efa5b2ff7aaf76d2a7e1f3b9ef8e0d3aa7fbcb2f3408f3b87067"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_visor_20261114_diagnostico.json",
+      "bytes": 1186,
+      "sha256": "c37aa65788ec734268930a56ba7dc26b67ebce2693699193388b75a3cc3b4989"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_visor_20261114_estructura.html",
+      "bytes": 3444,
+      "sha256": "b461c8abd5a4841d7d353c1b0ebea38f85ba8ca964c3ffd90cff535e0d6e3d73"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_visor_ajax_calendario_20261116.json",
+      "bytes": 490,
+      "sha256": "4dd8eaf91db7b842557937f537856c60d8cec2dec85ff5ae8cd6c9d525047f79"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_visor_ajax_reintento_20261116T050541Z.json",
+      "bytes": 5643,
+      "sha256": "e7ecb52dfbd821d4c64f3ebac13406bfb8284be4bcb921c7ebf6696e5882ed9b"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_visor_ajax_variantes_ui_20261116.json",
+      "bytes": 437,
+      "sha256": "13787ffb833a30a0aad82e2759e43795fe5d05063e50d1feda9057769c83c111"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_visor_calendario_20261116.json",
+      "bytes": 966,
+      "sha256": "e8841ddf78b919a43fbcda74baed16553743a69e04ffac73d4fc855b47e2d342"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_visor_cdx_indisponible_20261116.json",
+      "bytes": 501,
+      "sha256": "29a3aebfdeb899a4f29f6b523d45c2c29e4d458176afa393633764581482745e"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/recuperados_calendario/coneval_visor_reintento_20261116T050417Z.json",
+      "bytes": 1390,
+      "sha256": "6f158ab9dfb3094124dd48f4115e3cadafa27853d5387de1b2df2f74f05cba70"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2020_descarga_segunda_revision.json",
+      "bytes": 1029,
+      "sha256": "411d61ea03d78b10e3dcb4fcd92b0526eea6218d08853dbc844be6382a16c91e"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2020_http_20261115.json",
+      "bytes": 1935,
+      "sha256": "54e84d281025d165cb722842430a9772c8834145d525843ee57105b0eabcfd7a"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2020_tercera_revision.json",
+      "bytes": 965,
+      "sha256": "44eed16944a1fc20faaa4227f3b82a3eeb9f5d214aff80884d6a6e43aaa44684"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2021_descarga_segunda_revision.json",
+      "bytes": 723,
+      "sha256": "3bff84259ed180375ba6cbf45b0242d7c15dc587e0cf6af82063e9fb87aca328"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2021_http_20261115.json",
+      "bytes": 1919,
+      "sha256": "126ce40b33c041690b42c40005a8ac39ab450d911f26a2a87903535283b7ed4e"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2021_replay.json",
+      "bytes": 577,
+      "sha256": "b10daad2f74a7a25ecc405bd28e39311ed61e5a3a94d76c51ced3f87771ad8d7"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2021_tercera_revision.json",
+      "bytes": 623,
+      "sha256": "bf7b85e8367932f4a2f89c5f55c4e4fcb8096b296709fb856e64a0090ec85926"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2022_descarga_segunda_revision.json",
+      "bytes": 1029,
+      "sha256": "33c6091bd520336b4db69fa4c64ffb15e392c82ac9143644dabfcdd0daa32b95"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2022_http_20261115.json",
+      "bytes": 2491,
+      "sha256": "f94abd4edb89e545405c9dc6f7baa4d9b53e9f4053ea96e7b05ebcb5ddaa5d5b"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2022_replay.json",
+      "bytes": 577,
+      "sha256": "2e71a99ecf9820357014aa077b8dc4a6febbdd7ee0220900f813f501f0378d4d"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2022_tercera_revision.json",
+      "bytes": 965,
+      "sha256": "5408c8f03afc76ba65923652d62d1e65279a9fc76483d167cc1df44930226f87"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2023_descarga_segunda_revision.json",
+      "bytes": 1029,
+      "sha256": "9b4cfa6a783bf1920e74a2a54eb4704267f6fcd50c51b85f9dcf14cce84074fe"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2023_http_20261115.json",
+      "bytes": 1546,
+      "sha256": "578c2d552ba797a123ab03e17200e171ffc4997bc8ba43101486661502c1c1b7"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2023_replay.json",
+      "bytes": 577,
+      "sha256": "85521ab9cb5182f29f2d336270fe709943a4e492056db92997b2f443a6129f27"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2023_tercera_revision.json",
+      "bytes": 965,
+      "sha256": "483846ee44d8693a5bc7ddfb0dc2b166e7fa8645c37105035303173fe88a3134"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2024_descarga_segunda_revision.json",
+      "bytes": 1029,
+      "sha256": "ba44df981aaee7b134035e5fcbc67373914d192098ebc736e32db75a67c2ae20"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2024_http_20261115.json",
+      "bytes": 2490,
+      "sha256": "632ce52296a0e6128247d45b22c384253d1f2243bdcbb255c9b36290cad7eccf"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2024_replay.json",
+      "bytes": 577,
+      "sha256": "69537810db32f4b447fd46d15380fdc57cc6065743d4d700cfbf4dfb903537de"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2024_tercera_revision.json",
+      "bytes": 965,
+      "sha256": "40adff53ad9cdb5d9a7871cee3532d2a9a0ec4ad7ac868599447f17b51b4554e"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2025_descarga_segunda_revision.json",
+      "bytes": 1029,
+      "sha256": "5252343bc38eca3cc0b83b7cfb25d24a403dfb93df925fb084bef3d385f3aedc"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2025_http_20261115.json",
+      "bytes": 1545,
+      "sha256": "19f2784a35654930889dbde94a9c0de92fd1a91e8efdb9ff7664ccc42716e067"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2025_replay.json",
+      "bytes": 577,
+      "sha256": "5bfafeaf7c675108d416b5f84f8223ebd257c158581cc2ace5968a0f83a29455"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_ef2025_tercera_revision.json",
+      "bytes": 965,
+      "sha256": "588f6f61ab688687ac7c296e84aa0b29e1422341f75bf7d9bc2111c2881c4c1a"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_entidades_replay.json",
+      "bytes": 5382,
+      "sha256": "14199c8965a7537c00ac4b113d3f21b31757dc081f141ba202fd0f7aab18390f"
+    },
+    {
+      "ruta": "evidencias/revision_20261114/shcp_portal_replay.json",
+      "bytes": 4979,
+      "sha256": "0bac98f52e1583345d1a6f46359ea9a86a9c6d63628b979e184f1a7911c55572"
+    },
+    {
+      "ruta": "revision_http_20261115.csv",
+      "bytes": 6027,
+      "sha256": "fd9622c2b70909e8f903bb6400bebdbeef12ed417d736bc20a2551ee9d407dfa"
+    },
+    {
+      "ruta": "revision_http_20261115.json",
+      "bytes": 15072,
+      "sha256": "e122ef947c2c985414afcedc742f676022d57049b69575d81e68a5e2105d0aaa"
+    },
+    {
+      "ruta": "revision_snapshots_20261114.csv",
+      "bytes": 40381,
+      "sha256": "cca7ca3e339b8dca9eb556ca8899c133767d312f2ab7edc8ef97bd0f1f47edb5"
+    },
+    {
+      "ruta": "revision_snapshots_20261114.json",
+      "bytes": 320318,
+      "sha256": "3b8e5e17ad998dddfa0f4c722dfeb1e7f2125e18a55ca44b2edbf86ba5f10326"
+    }
+  ],
+  "cantidad_archivos": 71,
+  "bytes_totales": 5281960
+}

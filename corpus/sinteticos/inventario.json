@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "categoria": "sinteticos",
+  "fecha_respaldo_utc": "2026-11-14T03:35:15.067229+00:00",
+  "commit_repositorio_origen": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+  "copia_de_bytes_originales": true,
+  "datos_nuevos_generados": false,
+  "archivos": [
+    {
+      "ruta": "fuentes/scripts/generate_synthetic_data.py",
+      "tipo": "copia_integra_local",
+      "rol": "generador_warehouse_sintetico",
+      "fuente_repositorio": "scripts/generate_synthetic_data.py",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 37263,
+      "sha256": "98f81c4dcf0b500830502708396cc97c4ea438d60ee32ae2e579b841c09b281f"
+    },
+    {
+      "ruta": "fuentes/scripts/evaluacion/generar_dataset_obras.py",
+      "tipo": "copia_integra_local",
+      "rol": "generador_simulacion_proceso_y_covariables_embebidas",
+      "fuente_repositorio": "scripts/evaluacion/generar_dataset_obras.py",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 13344,
+      "sha256": "af6a914e699004aae95792e8fc71097f05465bf9e07d605d8c4dad152c93294c"
+    },
+    {
+      "ruta": "fuentes/scripts/evaluacion/eval_deteccion_v2.py",
+      "tipo": "copia_integra_local",
+      "rol": "evaluacion_con_semillas_y_prevalencias",
+      "fuente_repositorio": "scripts/evaluacion/eval_deteccion_v2.py",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 7851,
+      "sha256": "a1d8796bcdc8ae6568f1db42045037b0f214b3adff7552709a053100fd1c2e1c"
+    },
+    {
+      "ruta": "fuentes/scripts/evaluacion/eval_criterio_costo.py",
+      "tipo": "copia_integra_local",
+      "rol": "evaluacion_criterio_costo_por_tipo",
+      "fuente_repositorio": "scripts/evaluacion/eval_criterio_costo.py",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 8490,
+      "sha256": "ae939333771e63b3dff2bb6d4d8bcdf02be5b0ff1275a6f6b4810cd3764d71f4"
+    },
+    {
+      "ruta": "fuentes/scripts/cifras_capitulo.py",
+      "tipo": "copia_integra_local",
+      "rol": "medicion_de_poblacion_sintetica_y_eventos",
+      "fuente_repositorio": "scripts/cifras_capitulo.py",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 4508,
+      "sha256": "c0f42557558d91222515f498e0574cf5b7eaa0729fbb3fee7511fb133ea6194b"
+    },
+    {
+      "ruta": "fuentes/db/DDLBASEObPub.sql",
+      "tipo": "copia_integra_local",
+      "rol": "esquema_operacional_requerido_por_generador",
+      "fuente_repositorio": "db/DDLBASEObPub.sql",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 8370,
+      "sha256": "26038afede3880ccec535e88eea3fc03f74434bb09aa7a5629caf02abbdd273a"
+    },
+    {
+      "ruta": "fuentes/db/arquitectura/ESQUEMA DEL DATA WAREHOUSE.sql",
+      "tipo": "copia_integra_local",
+      "rol": "esquema_warehouse_requerido_por_generador",
+      "fuente_repositorio": "db/arquitectura/ESQUEMA DEL DATA WAREHOUSE.sql",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 18819,
+      "sha256": "c6ba399b946c7ff7bac9d0b2837e63b37ab355a2dc3f46b8263ca582856bed6a"
+    },
+    {
+      "ruta": "fuentes/db/arquitectura/FUNCIONES Y TRIGGERS.sql",
+      "tipo": "copia_integra_local",
+      "rol": "funciones_y_disparadores_que_tambien_crean_eventos",
+      "fuente_repositorio": "db/arquitectura/FUNCIONES Y TRIGGERS.sql",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 29737,
+      "sha256": "356f3208207472493ac8c49644562aa69ed3e72a2b983f94a5631a96f203a358"
+    },
+    {
+      "ruta": "fuentes/docker/compose.yml",
+      "tipo": "copia_integra_local",
+      "rol": "entorno_de_ejecucion_declarado_y_orden_de_carga_SQL",
+      "fuente_repositorio": "docker/compose.yml",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 2626,
+      "sha256": "0e89a86cfc17dacb664abefdb7c4186fd0ae2fb8a21b45be375629c2f0a949eb"
+    },
+    {
+      "ruta": "fuentes/docker/Dockerfile.api",
+      "tipo": "copia_integra_local",
+      "rol": "version_Python_y_entorno_original",
+      "fuente_repositorio": "docker/Dockerfile.api",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 985,
+      "sha256": "9f62b03fc471699597ebe6b402ea52f4f131aceb0a786c4c2d5c385fd48ff1f6"
+    },
+    {
+      "ruta": "fuentes/backend/requirements.txt",
+      "tipo": "copia_integra_local",
+      "rol": "dependencias_fijadas_del_entorno_original",
+      "fuente_repositorio": "backend/requirements.txt",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 221,
+      "sha256": "a92d473c39f9145a6d30b01db9c2000b87fda5e4a0bcd82ba490566b1791d0fb"
+    },
+    {
+      "ruta": "fuentes/lakehouse/requirements.txt",
+      "tipo": "copia_integra_local",
+      "rol": "dependencias_del_lago_incluye_numpy_fijado",
+      "fuente_repositorio": "lakehouse/requirements.txt",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 170,
+      "sha256": "b459153cef8e6bafa90291997fbf8d3dced5068e8f3ad28f7aa0e643c8609b5f"
+    },
+    {
+      "ruta": "resultados_preexistentes/criterio_costo.json",
+      "tipo": "copia_integra_local",
+      "rol": "resumen_de_evaluacion_preexistente_no_dataset_de_filas",
+      "fuente_repositorio": "lakehouse/verificacion/criterio_costo.json",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 29762,
+      "sha256": "809cab20337e331cf8557f5a0cb1a2e87334b2f42100466ef69eb8e9ec59d22b"
+    },
+    {
+      "ruta": "resultados_preexistentes/criterio_costo_semillas_52_61.json",
+      "tipo": "copia_integra_local",
+      "rol": "resumen_de_evaluacion_preexistente_semillas_52_61_no_dataset_de_filas",
+      "fuente_repositorio": "lakehouse/verificacion/criterio_costo_semillas_52_61.json",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 29816,
+      "sha256": "0938b99635baf69c28bb9715befd322cbc51fa87173043b89ddf8f32af5c9ab9"
+    },
+    {
+      "ruta": "resultados_preexistentes/cifras_capitulo.json",
+      "tipo": "copia_integra_local",
+      "rol": "mediciones_preexistentes_no_dataset_de_filas",
+      "fuente_repositorio": "lakehouse/verificacion/cifras_capitulo.json",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 693,
+      "sha256": "ba96dd1f1172f4a2c2bb2452b343e1b98593f01b1fd289d26724c0960717d2eb"
+    },
+    {
+      "ruta": "creditos/README_original.md",
+      "tipo": "copia_integra_local",
+      "rol": "creditos_y_separacion_explicita_entre_sinteticos_y_oficiales",
+      "fuente_repositorio": "README.md",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 9917,
+      "sha256": "6549d0765f03911222f607257920946eec2c3a4179af36e2a0d1f93a78bdc4be"
+    },
+    {
+      "ruta": "creditos/LICENSE_original.md",
+      "tipo": "copia_integra_local",
+      "rol": "licencia_MIT_y_creditos_humanos_originales",
+      "fuente_repositorio": "LICENSE.md",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 1166,
+      "sha256": "8e728051532cf0e6081f9eac83bf06141c321f31323bc86b6b2106953f030419"
+    },
+    {
+      "ruta": "fuentes/scripts/generar_snapshot_mapa.mjs",
+      "tipo": "copia_integra_local",
+      "rol": "proyector_de_snapshot_de_demostracion_con_insumo_ausente",
+      "fuente_repositorio": "scripts/generar_snapshot_mapa.mjs",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 9346,
+      "sha256": "0e811c1fcc1058e6058ec137e729438a8610757f3d3038840b83854bf899c4f3"
+    },
+    {
+      "ruta": "README.md",
+      "tipo": "documentacion_de_respaldo_nueva",
+      "bytes": 2253,
+      "sha256": "3b9a1a3366d1799758a90296574916f74a998668d6de493ca79061a5ec9a14a4"
+    },
+    {
+      "ruta": "procedencia.json",
+      "tipo": "documentacion_de_respaldo_nueva",
+      "bytes": 7731,
+      "sha256": "61582b00d18729884134cc5a124bfbe1b4d3efdd7a5aaab078625c287aada716"
+    }
+  ],
+  "total_archivos_inventariados": 20,
+  "total_bytes_inventariados": 223068,
+  "nota": "El inventario no se incluye en su propia lista. Documentacion nueva se distingue de cada copia integra original."
+}

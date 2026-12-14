@@ -1,0 +1,26 @@
+{
+  "version_esquema": 1,
+  "id": "shcp_ef2025",
+  "original": {
+    "nombre": "ef2025.zip",
+    "bytes": 23653848,
+    "sha256": "8ea8f91a96760332697a4ef4d1d7c0bd74a919c20fe1a9a58c9eb5bb9b765c2e"
+  },
+  "limite_fragmento_bytes": 20000000,
+  "tipo": "fragmentos",
+  "reconstruccion": "Concatenar partes por secuencia ascendente, sin separadores.",
+  "partes": [
+    {
+      "secuencia": 1,
+      "ruta": "oficiales/shcp_ef2025/ef2025.zip.part0001",
+      "bytes": 20000000,
+      "sha256": "2810f393144c23d21d4b356c7e4e7aceec8e77585c4be30705c22bd0133045eb"
+    },
+    {
+      "secuencia": 2,
+      "ruta": "oficiales/shcp_ef2025/ef2025.zip.part0002",
+      "bytes": 3653848,
+      "sha256": "a112a424e4349fae5d0775899f4ba87c29e3988ca9acfe6d97541a5dfa0cff38"
+    }
+  ]
+}

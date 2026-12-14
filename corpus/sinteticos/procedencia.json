@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "categoria": "sinteticos",
+  "fecha_respaldo_utc": "2026-11-14T03:35:15.067229+00:00",
+  "commit_repositorio_origen": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+  "datos_nuevos_generados": false,
+  "estado_dataset_original": "No se localizo una exportacion preexistente de las filas sinteticas en las rutas inspeccionadas. Se conservan generadores, insumos embebidos y resultados de evaluacion ya presentes.",
+  "escenarios": [
+    {
+      "nombre": "warehouse_del_capitulo",
+      "generador": "fuentes/scripts/generate_synthetic_data.py",
+      "random_seed": 42,
+      "Faker_seed_instance": 42,
+      "Faker_locale": "es_MX",
+      "periodo_dim_tiempo_y_snapshot": "2024-2025",
+      "constantes_declaradas": {
+        "TOTAL_OBRAS": 1247,
+        "TOTAL_COMUNIDADES": 55,
+        "TOTAL_EVENTOS": 8934,
+        "TOTAL_EVIDENCIAS": 3421,
+        "TOTAL_POBLADORES": 2341,
+        "TOTAL_PROPUESTAS": 2156,
+        "TOTAL_VOTOS": 8723,
+        "PRESUPUESTO_TOTAL_MXN": 127400000
+      },
+      "advertencias_reproducibilidad": [
+        "Sembrar el RNG no demuestra identidad de un dataset exportado: no se encontro un volcado de filas para comparar.",
+        "Faker se instala sin version fijada en docker/compose.yml; el repositorio no fija su version.",
+        "El generador lee claves SQL sin ORDER BY; los resultados pueden depender del estado y orden de la base.",
+        "Los 8934 eventos declarados son eventos de azar del generador; tambien existen eventos por votos y disparadores. cifras_capitulo.json conserva mediciones de una instancia, no una verificacion nueva."
+      ]
+    },
+    {
+      "nombre": "evaluacion_de_deteccion_por_proceso",
+      "generador": "fuentes/scripts/evaluacion/generar_dataset_obras.py",
+      "rng": "numpy.random.default_rng",
+      "semilla_por_omision": 42,
+      "prevalencia_por_omision": 0.15,
+      "rango_obras_por_comunidad": {
+        "min_inclusivo": 6,
+        "max_exclusivo": 14
+      },
+      "anios": [
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "insumos": "COMUNIDADES, IDS, TIPOS_OBRA, CAUSAS y distribuciones se conservan en el codigo original; son insumos simulados del escenario, no estadisticas oficiales.",
+      "salida_declarada": "datos_sinteticos/obras_temascaltepec.json",
+      "salida_declarada_localizada": false,
+      "verdad_de_terreno": [
+        "es_anomalia_real",
+        "causa_latente"
+      ]
+    },
+    {
+      "nombre": "eval_deteccion_v2",
+      "evaluador": "fuentes/scripts/evaluacion/eval_deteccion_v2.py",
+      "semillas_por_omision": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "prevalencias_por_omision": [
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "IsolationForest_random_state": "la semilla de cada corrida"
+    },
+    {
+      "nombre": "eval_criterio_costo",
+      "evaluador": "fuentes/scripts/evaluacion/eval_criterio_costo.py",
+      "semillas_por_omision": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "prevalencias": [
+        0.05,
+        0.1,
+        0.15,
+        0.2
+      ],
+      "semillas_registradas_en_resultados_preexistentes": {
+        "criterio_costo.json": {
+          "prevalencias_y_semillas": {
+            "0.05": [
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51
+            ],
+            "0.10": [
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51
+            ],
+            "0.15": [
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51
+            ],
+            "0.20": [
+              42,
+              43,
+              44,
+              45,
+              46,
+              47,
+              48,
+              49,
+              50,
+              51
+            ]
+          },
+          "nota": "Leido del campo semillas del resumen de comparacion pareada. No se vuelve a ejecutar la evaluacion."
+        },
+        "criterio_costo_semillas_52_61.json": {
+          "prevalencias_y_semillas": {
+            "0.05": [
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61
+            ],
+            "0.10": [
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61
+            ],
+            "0.15": [
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61
+            ],
+            "0.20": [
+              52,
+              53,
+              54,
+              55,
+              56,
+              57,
+              58,
+              59,
+              60,
+              61
+            ]
+          },
+          "nota": "Leido del campo semillas del resumen de comparacion pareada. No se vuelve a ejecutar la evaluacion."
+        }
+      }
+    },
+    {
+      "nombre": "snapshot_de_demostracion_de_otro_sitio",
+      "generador": "fuentes/scripts/generar_snapshot_mapa.mjs",
+      "fuente_declarada": "docs/js/static_backend.js",
+      "fuente_declarada_localizada": false,
+      "salida_declarada": "docs/mapa/api/public/{obras,regiones,resumen}",
+      "salida_declarada_localizada": false,
+      "fecha_observacion_declarada": "2025-08-31",
+      "nota": "Se conserva el proyector presente en el repositorio, pero no se ejecuta ni se inventa la semilla de navegador ausente."
+    }
+  ],
+  "rutas_inspeccionadas": [
+    "C:\\dev\\PublicMunicipalWorks_IJCOPI\\datos_sinteticos",
+    "C:\\dev\\Data_Warehouse_static\\datos_sinteticos",
+    "C:\\dev\\Data_Warehouse_IJCOPI\\datos_sinteticos",
+    "C:/dev: busqueda por nombre obras_temascaltepec.json y patrones sinteticos/synthetic JSON, incluidos ocultos/ignorados salvo .git, node_modules y .venv"
+  ],
+  "licencia_codigo": "MIT; copia integra en creditos/LICENSE_original.md",
+  "creditos_declarados": {
+    "origen": "Urigc/Obras_publicas",
+    "repositorio_del_capitulo": "gabrielhuav/PublicMunicipalWorks_DWH",
+    "personas": [
+      "Uriel Gonzalez Casiano",
+      "Marco Tulio Maldonado Mejia",
+      "Gabriel Hurtado Aviles"
+    ],
+    "detalle": "Se preservan sin cambios los creditos y la ortografia de README_original.md y LICENSE_original.md."
+  },
+  "limites": [
+    "Este respaldo no ejecuta generadores ni evaluadores y no modifica una base de datos.",
+    "Los JSON de resultados son resumenes preexistentes, no registros administrativos ni los datasets de entrada completos.",
+    "No se localizaron el seed de navegador docs/js/static_backend.js ni docs/mapa/api/public en este checkout; scripts/generar_snapshot_mapa.mjs remite a esos recursos de otro sitio y no prueba la existencia local de ese dataset.",
+    "Las dependencias de evaluacion incluyen numpy y scikit-learn; el repositorio no incluye un bloqueo completo de versiones de evaluacion."
+  ]
+}

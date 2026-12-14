@@ -1,0 +1,271 @@
+{
+  "metodo": "HTTP directo curl, TLS normal, sin cookies de perfil; solicitudes secuenciales sin reintentos automáticos",
+  "registros": [
+    {
+      "id": "shcp_ef2021",
+      "fuente_id": "shcp_ef2021",
+      "editor": "Secretaría de Hacienda y Crédito Público",
+      "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2021/ef2021.zip",
+      "url_solicitada": "https://web.archive.org/web/20261114034733id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2021/ef2021.zip",
+      "url_final": "https://web.archive.org/web/20261114034733id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2021/ef2021.zip",
+      "consulta_inicio_utc": "2026-11-15T08:03:55.857086+00:00",
+      "consulta_fin_utc": "2026-11-15T08:09:51.393932+00:00",
+      "consulta_fin_local": "2026-11-15T02:09:51.393932-06:00",
+      "fecha_captura_utc": "2026-11-14T03:47:33+00:00",
+      "fecha_captura_local": "2026-11-13T21:47:33-06:00",
+      "http_status": 200,
+      "bytes_esperados": 1556454258,
+      "sha256_esperado": "6170b51d3df49f60e2b1a3ce28b2decd10370c028f267080343df6ceb0afd9c4",
+      "bytes_recibidos": 1556454258,
+      "sha256_recibido": "6170b51d3df49f60e2b1a3ce28b2decd10370c028f267080343df6ceb0afd9c4",
+      "coincide_original": true,
+      "archivo_externo": "@cache/wayback_http_20261115/shcp_ef2021.download",
+      "resultado": "verificado",
+      "respuestas": [
+        {
+          "url": "https://web.archive.org/web/20261114034733id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2021/ef2021.zip",
+          "status": 200,
+          "headers": {
+            "content-type": "application/zip",
+            "content-length": "1556454258",
+            "x-archive-orig-content-length": "1556454258",
+            "memento-datetime": "Sat, 14 Nov 2026 03:47:33 GMT",
+            "x-archive-src": "spn2-20261113213414-wwwb-spn38.us.archive.org-8004.warc.gz"
+          },
+          "curl_exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "shcp_ef2020",
+      "fuente_id": "shcp_ef2020",
+      "editor": "Secretaría de Hacienda y Crédito Público",
+      "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2020/ef2020.zip",
+      "url_solicitada": "https://web.archive.org/web/20261114034730id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2020/ef2020.zip",
+      "url_final": "https://web.archive.org/web/20261114034730id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2020/ef2020.zip",
+      "consulta_inicio_utc": "2026-11-15T08:10:06.399098+00:00",
+      "consulta_fin_utc": "2026-11-15T08:10:37.125447+00:00",
+      "consulta_fin_local": "2026-11-15T02:10:37.125447-06:00",
+      "fecha_captura_utc": "2026-11-14T03:47:30+00:00",
+      "fecha_captura_local": "2026-11-13T21:47:30-06:00",
+      "http_status": 200,
+      "bytes_esperados": 213950594,
+      "sha256_esperado": "bbbe4792bacad3d34067bfd9396d345fa9b1a7be1011d280d72dfcbc0e3e9bbc",
+      "bytes_recibidos": 213950594,
+      "sha256_recibido": "bbbe4792bacad3d34067bfd9396d345fa9b1a7be1011d280d72dfcbc0e3e9bbc",
+      "coincide_original": true,
+      "archivo_externo": "@cache/wayback_http_20261115/shcp_ef2020.download",
+      "resultado": "verificado",
+      "respuestas": [
+        {
+          "url": "https://web.archive.org/web/20261114034730id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2020/ef2020.zip",
+          "status": 200,
+          "headers": {
+            "content-type": "application/zip",
+            "content-length": "213950594",
+            "x-archive-orig-content-length": "213950594",
+            "memento-datetime": "Sat, 14 Nov 2026 03:47:30 GMT",
+            "x-archive-src": "spn2-20261114090532/spn2-20261114033249-wwwb-spn38.us.archive.org-8000.warc.gz"
+          },
+          "curl_exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "shcp_ef2022",
+      "fuente_id": "shcp_ef2022",
+      "editor": "Secretaría de Hacienda y Crédito Público",
+      "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+      "url_solicitada": "https://web.archive.org/web/20261114034736id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+      "url_final": "https://web.archive.org/web/20230605153609id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+      "consulta_inicio_utc": "2026-11-15T08:10:52.130491+00:00",
+      "consulta_fin_utc": "2026-11-15T08:11:10.646600+00:00",
+      "consulta_fin_local": "2026-11-15T02:11:10.646600-06:00",
+      "fecha_captura_utc": "2023-06-05T15:36:09+00:00",
+      "fecha_captura_local": "2023-06-05T09:36:09-06:00",
+      "http_status": 200,
+      "bytes_esperados": 103837470,
+      "sha256_esperado": "812ce8960096c8c80e4a8b496e0bfd84779f28bb6dddda909318c195f7b54b56",
+      "bytes_recibidos": 91131578,
+      "sha256_recibido": "878f8aa911a3cc2ec0898391ff88928333ba279975241eea9738af74ac6c24a5",
+      "coincide_original": false,
+      "archivo_externo": "@cache/wayback_http_20261115/shcp_ef2022.download",
+      "resultado": "no_verificado",
+      "respuestas": [
+        {
+          "url": "https://web.archive.org/web/20261114034736id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+          "status": 302,
+          "headers": {
+            "content-type": "text/plain; charset=utf-8",
+            "content-length": "0",
+            "location": "https://web.archive.org/web/20230605153609id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip"
+          },
+          "curl_exit": 0,
+          "error": ""
+        },
+        {
+          "url": "https://web.archive.org/web/20230605153609id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+          "status": 200,
+          "headers": {
+            "content-type": "application/zip",
+            "content-length": "91131578",
+            "x-archive-orig-content-length": "91131578",
+            "memento-datetime": "Mon, 05 Jun 2023 15:36:09 GMT",
+            "x-archive-src": "SPNOUTLINKS-20230605153458-crawl900/SPNOUTLINKS-20230605153503-00874.warc.gz"
+          },
+          "curl_exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "shcp_ef2023",
+      "fuente_id": "shcp_ef2023",
+      "editor": "Secretaría de Hacienda y Crédito Público",
+      "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2023/ef2023.zip",
+      "url_solicitada": "https://web.archive.org/web/20261114034911id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2023/ef2023.zip",
+      "url_final": "https://web.archive.org/web/20261114034911id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2023/ef2023.zip",
+      "consulta_inicio_utc": "2026-11-15T08:11:25.648406+00:00",
+      "consulta_fin_utc": "2026-11-15T08:11:26.135424+00:00",
+      "consulta_fin_local": "2026-11-15T02:11:26.135424-06:00",
+      "fecha_captura_utc": "",
+      "fecha_captura_local": "",
+      "http_status": 404,
+      "bytes_esperados": 139189201,
+      "sha256_esperado": "354f2a4a8560b0bef3b3718be7bc0d8a2efbd46c1111f94d0b50e25055de1df9",
+      "bytes_recibidos": 0,
+      "sha256_recibido": "",
+      "coincide_original": false,
+      "archivo_externo": "",
+      "resultado": "no_verificado",
+      "respuestas": [
+        {
+          "url": "https://web.archive.org/web/20261114034911id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2023/ef2023.zip",
+          "status": 404,
+          "headers": {
+            "content-type": "text/html"
+          },
+          "curl_exit": 22,
+          "error": "curl: (22) The requested URL returned error: 404"
+        }
+      ]
+    },
+    {
+      "id": "shcp_ef2024",
+      "fuente_id": "shcp_ef2024",
+      "editor": "Secretaría de Hacienda y Crédito Público",
+      "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+      "url_solicitada": "https://web.archive.org/web/20261114034914id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+      "url_final": "https://web.archive.org/web/20250114215832id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+      "consulta_inicio_utc": "2026-11-15T08:11:41.138141+00:00",
+      "consulta_fin_utc": "2026-11-15T08:11:51.887536+00:00",
+      "consulta_fin_local": "2026-11-15T02:11:51.887536-06:00",
+      "fecha_captura_utc": "2025-01-14T21:58:32+00:00",
+      "fecha_captura_local": "2025-01-14T15:58:32-06:00",
+      "http_status": 200,
+      "bytes_esperados": 58391226,
+      "sha256_esperado": "63656106a607d59fcf74e92574a95ac46c44b2beef7d328acf4959e416f39c34",
+      "bytes_recibidos": 44097311,
+      "sha256_recibido": "14f1b368313d942e0bb98783d05ee1db46f46f7bc174d3b758e298a86e34b71c",
+      "coincide_original": false,
+      "archivo_externo": "@cache/wayback_http_20261115/shcp_ef2024.download",
+      "resultado": "no_verificado",
+      "respuestas": [
+        {
+          "url": "https://web.archive.org/web/20261114034914id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+          "status": 302,
+          "headers": {
+            "content-type": "text/plain; charset=utf-8",
+            "content-length": "0",
+            "location": "https://web.archive.org/web/20250114215832id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip"
+          },
+          "curl_exit": 0,
+          "error": ""
+        },
+        {
+          "url": "https://web.archive.org/web/20250114215832id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+          "status": 200,
+          "headers": {
+            "content-type": "application/zip",
+            "content-length": "44097311",
+            "x-archive-orig-content-length": "44097311",
+            "memento-datetime": "Tue, 14 Jan 2025 21:58:32 GMT",
+            "x-archive-src": "SPNOUTLINKS-20250114215315-crawl919/SPNOUTLINKS-20250114215522-00107.warc.gz"
+          },
+          "curl_exit": 0,
+          "error": ""
+        }
+      ]
+    },
+    {
+      "id": "shcp_ef2025",
+      "fuente_id": "shcp_ef2025",
+      "editor": "Secretaría de Hacienda y Crédito Público",
+      "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2025/ef2025.zip",
+      "url_solicitada": "https://web.archive.org/web/20261114034916id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2025/ef2025.zip",
+      "url_final": "https://web.archive.org/web/20261114034916id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2025/ef2025.zip",
+      "consulta_inicio_utc": "2026-11-15T08:12:06.890719+00:00",
+      "consulta_fin_utc": "2026-11-15T08:12:07.444982+00:00",
+      "consulta_fin_local": "2026-11-15T02:12:07.444982-06:00",
+      "fecha_captura_utc": "",
+      "fecha_captura_local": "",
+      "http_status": 404,
+      "bytes_esperados": 23653848,
+      "sha256_esperado": "8ea8f91a96760332697a4ef4d1d7c0bd74a919c20fe1a9a58c9eb5bb9b765c2e",
+      "bytes_recibidos": 0,
+      "sha256_recibido": "",
+      "coincide_original": false,
+      "archivo_externo": "",
+      "resultado": "no_verificado",
+      "respuestas": [
+        {
+          "url": "https://web.archive.org/web/20261114034916id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2025/ef2025.zip",
+          "status": 404,
+          "headers": {
+            "content-type": "text/html"
+          },
+          "curl_exit": 22,
+          "error": "curl: (22) The requested URL returned error: 404"
+        }
+      ]
+    },
+    {
+      "id": "inegi_iter2020_descarga_existente",
+      "fuente_id": "inegi_iter2020",
+      "editor": "INEGI",
+      "url_original": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip",
+      "url_solicitada": "https://web.archive.org/web/20260915090611id_/https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip",
+      "url_final": "https://web.archive.org/web/20260915090611id_/https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip",
+      "consulta_inicio_utc": "2026-11-15T08:12:22.447799+00:00",
+      "consulta_fin_utc": "2026-11-15T08:12:27.825591+00:00",
+      "consulta_fin_local": "2026-11-15T02:12:27.825591-06:00",
+      "fecha_captura_utc": "2026-09-15T09:06:11+00:00",
+      "fecha_captura_local": "2026-09-15T03:06:11-06:00",
+      "http_status": 200,
+      "bytes_esperados": 36615814,
+      "sha256_esperado": "9342fdbd45bda5897f2b827a12904843b6f8fb85d4e72da299e09e4d2422ab60",
+      "bytes_recibidos": 36615814,
+      "sha256_recibido": "9342fdbd45bda5897f2b827a12904843b6f8fb85d4e72da299e09e4d2422ab60",
+      "coincide_original": true,
+      "archivo_externo": "@cache/wayback_http_20261115/inegi_iter2020.download",
+      "resultado": "verificado",
+      "respuestas": [
+        {
+          "url": "https://web.archive.org/web/20260915090611id_/https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip",
+          "status": 200,
+          "headers": {
+            "content-type": "application/x-zip-compressed",
+            "content-length": "36615814",
+            "x-archive-orig-content-length": "36615814",
+            "memento-datetime": "Tue, 15 Sep 2026 09:06:11 GMT",
+            "x-archive-src": "SPNOUTLINKS-20260915080243387-00073-zeno-k8s-spn-outlinks-17/SPNOUTLINKS-20260915085411184-00002-zeno-k8s-spn-outlinks-crawl.warc.gz"
+          },
+          "curl_exit": 0,
+          "error": ""
+        }
+      ]
+    }
+  ]
+}

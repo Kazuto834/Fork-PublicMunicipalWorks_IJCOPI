@@ -1,0 +1,7 @@
+{
+  "url_consultada": "https://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fwww.datos.gob.mx%2Fdatatables%2Fajax%2F8f69861c-8422-4e68-8543-fb932062eab4*&output=json&filter=statuscode%3A200&collapse=digest",
+  "fecha_consulta_utc": "",
+  "fecha_registro_utc": "2026-11-16T04:50:49.620389+00:00",
+  "texto_observado": "Temporarily Offline. Internet Archive services are temporarily offline.",
+  "resultado": "El servicio no entregó el índice; no se interpreta como ausencia de capturas."
+}

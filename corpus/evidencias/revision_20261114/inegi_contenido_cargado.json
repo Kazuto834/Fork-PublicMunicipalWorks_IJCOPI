@@ -1,0 +1,23 @@
+{
+  "metodo": "Extractos transcritos de la lectura DOM real después de la carga dinámica, sin volver a abrir ni guardar los snapshots.",
+  "observaciones": [
+    {
+      "id": "inegi_cngmd_programa_existente",
+      "consultado_utc": "2026-11-14T18:42:47.163Z",
+      "url_final": "https://web.archive.org/web/20261012155440/https://www.inegi.org.mx/PROGRAMAS/CNGMD/2023/",
+      "titulo": "Censo Nacional de Gobiernos Municipales y Demarcaciones Territoriales de la Ciudad de México (CNGMD) 2023",
+      "extracto": "El Censo Nacional de Gobiernos Municipales y Demarcaciones Territoriales de la Ciudad de México 2023, tiene como objetivo generar información estadística y geográfica sobre la integración y funcionamientos de los ayuntamientos y de las alcaldías",
+      "secciones_visibles": ["Documentación", "Tabulados", "Datos abiertos", "Publicaciones", "Resultados generales", "Cuestionarios", "Documento de diseño"],
+      "resultado": "La página sí cargó presentación y secciones del programa. El primer estado, sólo con navegación, era transitorio. No se verificó cada tabla ni archivo enlazado."
+    },
+    {
+      "id": "inegi_iter2020_programa_existente",
+      "consultado_utc": "2026-11-14T18:42:47.390Z",
+      "url_final": "https://web.archive.org/web/20261109054125/https://www.inegi.org.mx/programas/ccpv/2020/",
+      "titulo": "Censo de Población y Vivienda (CPV) 2020",
+      "extracto": "El Censo de Población y Vivienda 2020 (Censo 2020) se realizó del 2 al 27 de marzo; en éste participaron poco más de 147 mil entrevistadoras y entrevistadores",
+      "secciones_visibles": ["Resultados generales", "Documentación", "Tabulados", "Microdatos", "Datos abiertos", "Publicaciones", "Herramientas"],
+      "resultado": "La página sí cargó presentación y secciones del programa. El primer estado, sólo con navegación, era transitorio. No se verificó cada tabla ni archivo enlazado."
+    }
+  ]
+}

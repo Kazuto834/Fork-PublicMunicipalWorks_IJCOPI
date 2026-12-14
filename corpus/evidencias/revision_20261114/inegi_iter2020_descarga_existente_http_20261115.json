@@ -1,0 +1,36 @@
+{
+  "id": "inegi_iter2020_descarga_existente",
+  "fuente_id": "inegi_iter2020",
+  "editor": "INEGI",
+  "url_original": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip",
+  "url_solicitada": "https://web.archive.org/web/20260915090611id_/https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip",
+  "url_final": "https://web.archive.org/web/20260915090611id_/https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip",
+  "consulta_inicio_utc": "2026-11-15T08:12:22.447799+00:00",
+  "consulta_fin_utc": "2026-11-15T08:12:27.825591+00:00",
+  "consulta_fin_local": "2026-11-15T02:12:27.825591-06:00",
+  "fecha_captura_utc": "2026-09-15T09:06:11+00:00",
+  "fecha_captura_local": "2026-09-15T03:06:11-06:00",
+  "http_status": 200,
+  "bytes_esperados": 36615814,
+  "sha256_esperado": "9342fdbd45bda5897f2b827a12904843b6f8fb85d4e72da299e09e4d2422ab60",
+  "bytes_recibidos": 36615814,
+  "sha256_recibido": "9342fdbd45bda5897f2b827a12904843b6f8fb85d4e72da299e09e4d2422ab60",
+  "coincide_original": true,
+  "archivo_externo": "@cache/wayback_http_20261115/inegi_iter2020.download",
+  "resultado": "verificado",
+  "respuestas": [
+    {
+      "url": "https://web.archive.org/web/20260915090611id_/https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip",
+      "status": 200,
+      "headers": {
+        "content-type": "application/x-zip-compressed",
+        "content-length": "36615814",
+        "x-archive-orig-content-length": "36615814",
+        "memento-datetime": "Tue, 15 Sep 2026 09:06:11 GMT",
+        "x-archive-src": "SPNOUTLINKS-20260915080243387-00073-zeno-k8s-spn-outlinks-17/SPNOUTLINKS-20260915085411184-00002-zeno-k8s-spn-outlinks-crawl.warc.gz"
+      },
+      "curl_exit": 0,
+      "error": ""
+    }
+  ]
+}

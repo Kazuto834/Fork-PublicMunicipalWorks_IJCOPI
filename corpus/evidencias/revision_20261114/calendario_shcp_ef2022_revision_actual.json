@@ -1,0 +1,18 @@
+{
+  "id": "shcp_ef2022",
+  "url_calendario_solicitada": "https://web.archive.org/web/*/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+  "consultado_utc": "2026-11-16T04:27:51.602Z",
+  "tipo_respaldo": "consulta_calendario_no_equivale_a_abrir_snapshot",
+  "enlaces_capturas": [
+    {
+      "texto": "July 7, 2022",
+      "url": "https://web.archive.org/web/20220707162448/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip"
+    },
+    {
+      "texto": "June 5, 2023",
+      "url": "https://web.archive.org/web/20230605153609/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip"
+    }
+  ],
+  "resumen": "Saved 2 times between July 7, 2022 and June 5, 2023.",
+  "url_final": "https://web.archive.org/web/20260000000000*/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip"
+}

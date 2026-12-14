@@ -1,0 +1,11 @@
+# Materiales sinteticos: procedencia y generadores
+
+Esta carpeta esta separada de los registros oficiales. Conserva byte por byte los generadores de la poblacion de demostracion y de las simulaciones de evaluacion, sus esquemas SQL, el entorno de ejecucion declarado y los resultados de evaluacion que ya existian en el repositorio. No se ejecuto ningun generador ni se fabricaron nuevos registros para completar el respaldo.
+
+No se encontro una exportacion preexistente de las filas sinteticas en las rutas inspeccionadas. Por eso esta carpeta es un respaldo de materiales de procedencia y reproduccion, no un supuesto dataset original. `resultados_preexistentes/` contiene resumenes ya existentes: no son las filas de entrada de las evaluaciones.
+
+`procedencia.json` registra las semillas, los periodos, las prevalencias y las limitaciones observadas. El warehouse declara semilla 42 y Faker es_MX; las evaluaciones usan por omision semillas 42 a 51 y prevalencias de 5, 10, 15 y 20 %. Se conserva ademas el resumen preexistente que registra semillas 52 a 61 en su campo `semillas`. Las listas territoriales, indices y distribuciones del simulador se preservan dentro de su codigo; no se presentan como insumos oficiales. El proyector `generar_snapshot_mapa.mjs` se conserva, pero su semilla de navegador y sus salidas no existen en este checkout; no se ejecuta con datos inventados. No hay garantia de reconstruccion identica: la version de Faker y el entorno completo de evaluacion no estan fijados, y las consultas del generador dependen del estado de la base.
+
+Los 8934 eventos son la constante de eventos al azar del generador: no representan por si solos todos los eventos del warehouse, que tambien recibe eventos por votos y disparadores. `cifras_capitulo.json` conserva la medicion preexistente de esa distincion.
+
+`creditos/` conserva la licencia MIT y los creditos humanos originales, incluidos Uriel Gonzalez Casiano, Marco Tulio Maldonado Mejia y Gabriel Hurtado Aviles, con su ortografia original. `inventario.json` registra fuente, tamano y SHA-256 de cada copia. Las copias bajo `fuentes/` conservan sus rutas relativas para inspeccion; el respaldo no constituye una nueva instalacion completa de la API o la base de datos.

@@ -1,0 +1,10 @@
+{
+  "integridad": "verificada",
+  "originales_externos_no_verificados": [],
+  "fuentes": 9,
+  "archivos_unicos_comprobados": 227,
+  "enlaces_locales_comprobados": 339,
+  "filas_csv": 317,
+  "errores": [],
+  "alcance": "Hash de originales completos desde sus partes o una copia preexistente, y de sus evidencias; enlaces y textos sin recursos externos. No certifica funcionamiento íntegro de aplicaciones web ni fechas desconocidas."
+}

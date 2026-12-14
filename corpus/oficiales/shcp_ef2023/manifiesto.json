@@ -1,0 +1,56 @@
+{
+  "version_esquema": 1,
+  "id": "shcp_ef2023",
+  "original": {
+    "nombre": "ef2023.zip",
+    "bytes": 139189201,
+    "sha256": "354f2a4a8560b0bef3b3718be7bc0d8a2efbd46c1111f94d0b50e25055de1df9"
+  },
+  "limite_fragmento_bytes": 20000000,
+  "tipo": "fragmentos",
+  "reconstruccion": "Concatenar partes por secuencia ascendente, sin separadores.",
+  "partes": [
+    {
+      "secuencia": 1,
+      "ruta": "oficiales/shcp_ef2023/ef2023.zip.part0001",
+      "bytes": 20000000,
+      "sha256": "446769c7ed0d6edb7f1cf6600b0e09d6a0dc2201241a0180bf115c644f7224ba"
+    },
+    {
+      "secuencia": 2,
+      "ruta": "oficiales/shcp_ef2023/ef2023.zip.part0002",
+      "bytes": 20000000,
+      "sha256": "f47f6c2b6aa4249771e922a56417272a0842dac0410af3eee11e5da4a5cbc603"
+    },
+    {
+      "secuencia": 3,
+      "ruta": "oficiales/shcp_ef2023/ef2023.zip.part0003",
+      "bytes": 20000000,
+      "sha256": "fbfda2268f7e4010df6730c14d086d95a168fee06ebbc8c3baf83aeedc9bde63"
+    },
+    {
+      "secuencia": 4,
+      "ruta": "oficiales/shcp_ef2023/ef2023.zip.part0004",
+      "bytes": 20000000,
+      "sha256": "f04a9d125c056f5add96ac1c0f233cea2b39fff516c2b4c4d40c50f04e5ba93a"
+    },
+    {
+      "secuencia": 5,
+      "ruta": "oficiales/shcp_ef2023/ef2023.zip.part0005",
+      "bytes": 20000000,
+      "sha256": "d30e52534ff92bea37d9bf535ae44db952f8a82cc12bf126b942f73f52d5ff70"
+    },
+    {
+      "secuencia": 6,
+      "ruta": "oficiales/shcp_ef2023/ef2023.zip.part0006",
+      "bytes": 20000000,
+      "sha256": "0e9db8629e41340481a484ab8b16e4aeaf21fa7fb23884521448b76a0e7ad507"
+    },
+    {
+      "secuencia": 7,
+      "ruta": "oficiales/shcp_ef2023/ef2023.zip.part0007",
+      "bytes": 19189201,
+      "sha256": "41d83cf1dd102d38bf45700822965320a4416ebca37b106193b8ae7e1e46badb"
+    }
+  ]
+}

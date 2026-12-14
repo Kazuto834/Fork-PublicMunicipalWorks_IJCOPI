@@ -1,0 +1,166 @@
+{
+  "descripcion": "Recuperacion de los originales fijados; los intentos fallidos no se confunden con los archivos aceptados",
+  "fuentes": [
+    {
+      "id": "shcp_ef2020",
+      "resultado_final": {
+        "id": "shcp_ef2020",
+        "url": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2020/ef2020.zip",
+        "fecha_utc": "2026-11-14T03:36:25.740845+00:00",
+        "original_cache": "@cache/bronce/shcp/gasto_federalizado/ciclo=2020/ef2020.zip",
+        "bytes_esperados": 213950594,
+        "sha256_esperado": "bbbe4792bacad3d34067bfd9396d345fa9b1a7be1011d280d72dfcbc0e3e9bbc",
+        "curl_exit_code": 0,
+        "bytes_recibidos": 213950594,
+        "bytes": 213950594,
+        "sha256": "bbbe4792bacad3d34067bfd9396d345fa9b1a7be1011d280d72dfcbc0e3e9bbc",
+        "estado": "verificado_descargado"
+      },
+      "intentos_previos": []
+    },
+    {
+      "id": "shcp_ef2021",
+      "resultado_final": {
+        "id": "shcp_ef2021",
+        "url": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2021/ef2021.zip",
+        "fecha_utc": "2026-11-14T03:36:25.740845+00:00",
+        "original_cache": "@cache/bronce/shcp/gasto_federalizado/ciclo=2021/ef2021.zip",
+        "bytes_esperados": 1556454258,
+        "sha256_esperado": "6170b51d3df49f60e2b1a3ce28b2decd10370c028f267080343df6ceb0afd9c4",
+        "curl_exit_code": 0,
+        "bytes_recibidos": 1556454258,
+        "bytes": 1556454258,
+        "sha256": "6170b51d3df49f60e2b1a3ce28b2decd10370c028f267080343df6ceb0afd9c4",
+        "estado": "verificado_descargado"
+      },
+      "intentos_previos": []
+    },
+    {
+      "id": "shcp_ef2022",
+      "resultado_final": {
+        "id": "shcp_ef2022",
+        "url": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+        "fecha_utc": "2026-11-14T03:36:25.739559+00:00",
+        "original_cache": "@cache/bronce/shcp/gasto_federalizado/ciclo=2022/ef2022.zip",
+        "bytes_esperados": 103837470,
+        "sha256_esperado": "812ce8960096c8c80e4a8b496e0bfd84779f28bb6dddda909318c195f7b54b56",
+        "curl_exit_code": 0,
+        "bytes_recibidos": 103837470,
+        "bytes": 103837470,
+        "sha256": "812ce8960096c8c80e4a8b496e0bfd84779f28bb6dddda909318c195f7b54b56",
+        "estado": "verificado_descargado"
+      },
+      "intentos_previos": []
+    },
+    {
+      "id": "shcp_ef2023",
+      "resultado_final": {
+        "id": "shcp_ef2023",
+        "url": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2023/ef2023.zip",
+        "fecha_utc": "2026-11-14T03:37:20.901208+00:00",
+        "original_cache": "@cache/bronce/shcp/gasto_federalizado/ciclo=2023/ef2023.zip",
+        "bytes_esperados": 139189201,
+        "sha256_esperado": "354f2a4a8560b0bef3b3718be7bc0d8a2efbd46c1111f94d0b50e25055de1df9",
+        "curl_exit_code": 0,
+        "bytes_recibidos": 139189201,
+        "bytes": 139189201,
+        "sha256": "354f2a4a8560b0bef3b3718be7bc0d8a2efbd46c1111f94d0b50e25055de1df9",
+        "estado": "verificado_descargado"
+      },
+      "intentos_previos": []
+    },
+    {
+      "id": "shcp_ef2024",
+      "resultado_final": {
+        "id": "shcp_ef2024",
+        "url": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+        "fecha_utc": "2026-11-14T03:38:25.893130+00:00",
+        "original_cache": "@cache/bronce/shcp/gasto_federalizado/ciclo=2024/ef2024.zip",
+        "bytes_esperados": 58391226,
+        "sha256_esperado": "63656106a607d59fcf74e92574a95ac46c44b2beef7d328acf4959e416f39c34",
+        "curl_exit_code": 0,
+        "bytes_recibidos": 58391226,
+        "bytes": 58391226,
+        "sha256": "63656106a607d59fcf74e92574a95ac46c44b2beef7d328acf4959e416f39c34",
+        "estado": "verificado_descargado"
+      },
+      "intentos_previos": []
+    },
+    {
+      "id": "shcp_ef2025",
+      "resultado_final": {
+        "id": "shcp_ef2025",
+        "url": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2025/ef2025.zip",
+        "fecha_utc": "2026-11-14T03:38:38.702796+00:00",
+        "original_cache": "@cache/bronce/shcp/gasto_federalizado/ciclo=2025/ef2025.zip",
+        "bytes_esperados": 23653848,
+        "sha256_esperado": "8ea8f91a96760332697a4ef4d1d7c0bd74a919c20fe1a9a58c9eb5bb9b765c2e",
+        "curl_exit_code": 0,
+        "bytes_recibidos": 23653848,
+        "bytes": 23653848,
+        "sha256": "8ea8f91a96760332697a4ef4d1d7c0bd74a919c20fe1a9a58c9eb5bb9b765c2e",
+        "estado": "verificado_descargado"
+      },
+      "intentos_previos": []
+    },
+    {
+      "id": "inegi_iter2020",
+      "resultado_final": {
+        "id": "inegi_iter2020",
+        "url": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip",
+        "fecha_utc": "2026-11-14T03:38:43.397714+00:00",
+        "original_cache": "@cache/bronce/inegi/censo2020/iter_00_cpv2020_csv.zip",
+        "bytes_esperados": 36615814,
+        "sha256_esperado": "9342fdbd45bda5897f2b827a12904843b6f8fb85d4e72da299e09e4d2422ab60",
+        "estado": "verificado_existente",
+        "bytes": 36615814,
+        "sha256": "9342fdbd45bda5897f2b827a12904843b6f8fb85d4e72da299e09e4d2422ab60"
+      },
+      "intentos_previos": []
+    },
+    {
+      "id": "inegi_cngmd2023",
+      "resultado_final": {
+        "id": "inegi_cngmd2023",
+        "url": "https://www.inegi.org.mx/contenidos/programas/cngmd/2023/datosabiertos/m2/contrata_publica_cngmd2023_csv.zip",
+        "fecha_utc": "2026-11-14T03:38:43.473438+00:00",
+        "original_cache": "@cache/bronce/inegi/cngmd2023/contrata_publica_cngmd2023_csv.zip",
+        "bytes_esperados": 3746888,
+        "sha256_esperado": "75ebca7c91196ef440749e072dd7a4a6b4b00cbbc1265d3d268870c845d333e7",
+        "curl_exit_code": 0,
+        "bytes_recibidos": 3746888,
+        "bytes": 3746888,
+        "sha256": "75ebca7c91196ef440749e072dd7a4a6b4b00cbbc1265d3d268870c845d333e7",
+        "estado": "verificado_descargado"
+      },
+      "intentos_previos": []
+    },
+    {
+      "id": "coneval_irs2020",
+      "resultado_final": {
+        "id": "coneval_irs2020",
+        "estado": "verificado_descargado_sesion_edge",
+        "url_manifiesto": "https://www.datos.gob.mx/dataset/ef697817-92a9-4937-8323-c08dda8bd00f/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/download/irs_municipal_2020.csv",
+        "url_recuperacion": "https://repodatos.atdt.gob.mx/api_update/coneval/rezago_social/irs_municipal_2020.csv",
+        "pagina_oficial": "https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c",
+        "fecha_utc": "2026-11-14T03:46:44.904168+00:00",
+        "bytes": 428572,
+        "sha256": "0103c1856ec61d9148e1f995b9f4cfebf27c7963749999a9a437e4b4d80491b1",
+        "nota": "Descargado mediante enlace visible en la ficha oficial, usando sesion Edge del usuario; curl403 no se acepto"
+      },
+      "intentos_previos": [
+        {
+          "id": "coneval_irs2020",
+          "url": "https://www.datos.gob.mx/dataset/ef697817-92a9-4937-8323-c08dda8bd00f/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/download/irs_municipal_2020.csv",
+          "fecha_utc": "2026-11-14T03:38:45.027299+00:00",
+          "original_cache": "@cache/bronce/coneval/rezago_social/irs_municipal_2020.csv",
+          "bytes_esperados": 428572,
+          "sha256_esperado": "0103c1856ec61d9148e1f995b9f4cfebf27c7963749999a9a437e4b4d80491b1",
+          "curl_exit_code": 22,
+          "estado": "pendiente",
+          "error": "curl: (22) The requested URL returned error: 403"
+        }
+      ]
+    }
+  ]
+}

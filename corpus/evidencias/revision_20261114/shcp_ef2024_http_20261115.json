@@ -1,0 +1,47 @@
+{
+  "id": "shcp_ef2024",
+  "fuente_id": "shcp_ef2024",
+  "editor": "Secretaría de Hacienda y Crédito Público",
+  "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+  "url_solicitada": "https://web.archive.org/web/20261114034914id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+  "url_final": "https://web.archive.org/web/20250114215832id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+  "consulta_inicio_utc": "2026-11-15T08:11:41.138141+00:00",
+  "consulta_fin_utc": "2026-11-15T08:11:51.887536+00:00",
+  "consulta_fin_local": "2026-11-15T02:11:51.887536-06:00",
+  "fecha_captura_utc": "2025-01-14T21:58:32+00:00",
+  "fecha_captura_local": "2025-01-14T15:58:32-06:00",
+  "http_status": 200,
+  "bytes_esperados": 58391226,
+  "sha256_esperado": "63656106a607d59fcf74e92574a95ac46c44b2beef7d328acf4959e416f39c34",
+  "bytes_recibidos": 44097311,
+  "sha256_recibido": "14f1b368313d942e0bb98783d05ee1db46f46f7bc174d3b758e298a86e34b71c",
+  "coincide_original": false,
+  "archivo_externo": "@cache/wayback_http_20261115/shcp_ef2024.download",
+  "resultado": "no_verificado",
+  "respuestas": [
+    {
+      "url": "https://web.archive.org/web/20261114034914id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+      "status": 302,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "content-length": "0",
+        "location": "https://web.archive.org/web/20250114215832id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip"
+      },
+      "curl_exit": 0,
+      "error": ""
+    },
+    {
+      "url": "https://web.archive.org/web/20250114215832id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+      "status": 200,
+      "headers": {
+        "content-type": "application/zip",
+        "content-length": "44097311",
+        "x-archive-orig-content-length": "44097311",
+        "memento-datetime": "Tue, 14 Jan 2025 21:58:32 GMT",
+        "x-archive-src": "SPNOUTLINKS-20250114215315-crawl919/SPNOUTLINKS-20250114215522-00107.warc.gz"
+      },
+      "curl_exit": 0,
+      "error": ""
+    }
+  ]
+}

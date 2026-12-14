@@ -1,0 +1,13 @@
+{
+  "url_original": "https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/view/8f69861c-8422-4e68-8543-fb932062eab4",
+  "url_calendario_solicitada": "https://web.archive.org/web/*/https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/view/8f69861c-8422-4e68-8543-fb932062eab4",
+  "url_final": "https://web.archive.org/web/20260000000000*/https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/view/8f69861c-8422-4e68-8543-fb932062eab4",
+  "consulta_utc": "2026-11-16T04:46:08.813Z",
+  "capturas_observadas": [
+    {
+      "texto": "November 14, 2026",
+      "url": "/web/20261114035134/https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/view/8f69861c-8422-4e68-8543-fb932062eab4"
+    }
+  ],
+  "resultado": "El componente view tiene una sola captura visible; consultar el calendario no equivale a abrirla."
+}

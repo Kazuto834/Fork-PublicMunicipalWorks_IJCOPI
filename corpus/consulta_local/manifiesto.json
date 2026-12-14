@@ -1,0 +1,74 @@
+{
+  "archivos": [
+    {
+      "ruta": "index.html",
+      "bytes": 106872,
+      "sha256": "fcb85096cf85bc9136084f6be2d1066237f0b7a3760a1827940424f06d581ab4"
+    },
+    {
+      "ruta": "registro.csv",
+      "bytes": 356134,
+      "sha256": "a5e30b46441bc50b9cd48a41743d27aeffc597186ed3965899e04a46002519c9"
+    },
+    {
+      "ruta": "registro.json",
+      "bytes": 445974,
+      "sha256": "48a7d609c4db34475d620a2f1a1848966c6f4fb5a8a512195168b609f7f87ee6"
+    },
+    {
+      "ruta": "textos/1aa4fe2f7986b77e.html",
+      "bytes": 28803,
+      "sha256": "980238ef5d699819f89b79bc58a83e2c4ffa2d84cd2cc7b07bd150d37f50cf73"
+    },
+    {
+      "ruta": "textos/32311b37df78e079.html",
+      "bytes": 23323,
+      "sha256": "5bb4e1150afe5c61be0a3c41a96efa25a6f7690fbc259400e693bb4acb13ab99"
+    },
+    {
+      "ruta": "textos/38e37e13d9e3c880.html",
+      "bytes": 6235,
+      "sha256": "3d78e49da8e63257bc2c66b37febb91459cf51a0d5be5ab877cd708507ceb57b"
+    },
+    {
+      "ruta": "textos/4bd35804eeec0e9a.html",
+      "bytes": 1023,
+      "sha256": "d3e85330673435ee3aed3d5f6b3e8a2b42f1e685fa58d76035c8315abf4a080b"
+    },
+    {
+      "ruta": "textos/5255ad5cfbfe3c4c.html",
+      "bytes": 8452,
+      "sha256": "ac3bd99645fb519dc92eba94d99e52cf835d433c9311eab71db8b19710676481"
+    },
+    {
+      "ruta": "textos/5718749d54c3e015.html",
+      "bytes": 5414,
+      "sha256": "0463f4750010d5644df85072a3a04ee77d1559277459791fc566fb78a148b321"
+    },
+    {
+      "ruta": "textos/7227f914002d0342.html",
+      "bytes": 8091,
+      "sha256": "eaae262ccaaac5fb99d1d483df70d4fa43b3af0bc8e2f315e91f7c7d7c9cf5d0"
+    },
+    {
+      "ruta": "textos/7aa61b240be3f503.html",
+      "bytes": 2936,
+      "sha256": "7a95be14f50e2c7a3a0a63ce503293a760f60d39e1a754eb0e5d651f867b9244"
+    },
+    {
+      "ruta": "textos/ac3bdf2f0722defe.html",
+      "bytes": 1977,
+      "sha256": "8998e1220b4ee7af1bd10ebc8caa8676f635d9494cc5f057affdd90b9466ff54"
+    },
+    {
+      "ruta": "textos/e64b396e4f1cc90d.html",
+      "bytes": 9195,
+      "sha256": "5f15acb27305791e37dca3dceeef5f1ae89d1e20d2ec7ac727f76174a3002d5f"
+    },
+    {
+      "ruta": "textos/f39c004ab415c66e.html",
+      "bytes": 33695,
+      "sha256": "47f2bdeaaeaf6691b032a0f18c1a29538e0219f101535b2a5404111dbf685bbd"
+    }
+  ]
+}

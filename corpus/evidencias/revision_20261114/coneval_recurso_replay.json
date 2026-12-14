@@ -1,0 +1,19 @@
+{
+  "inicio_utc": "2026-11-14T18:41:44.415Z",
+  "observado_utc": "2026-11-14T18:41:54.546Z",
+  "error_navegacion": "Timed out waiting for tab 657851925 to navigate to https://web.archive.org/web/20261114035133/https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c.",
+  "iframes": [
+    {
+      "src": "javascript:void(0)",
+      "title": ""
+    },
+    {
+      "src": "https://web.archive.org/web/20261114035133if_/https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/view/8f69861c-8422-4e68-8543-fb932062eab4",
+      "title": "Data viewer"
+    }
+  ],
+  "links": [],
+  "texto": "Saltar al contenido principal\nTrámites\nGobierno\nInicio\nBases de datos\nInstituciones\nCategorías\nVisualizaciones de datos\nVisualizaciones de datos\nInstituciones\nConsejo Nacional de...\nRezago social\nÍndice de rezago social...\nDescarga completa de base de datos\nPantalla completa \nIncrustar\n\n Esta vista de recurso no está disponible al momento. Haga click aquí para más información.\n\nDescargar recurso\n\nBases de datos\nÍndice de rezago...\nÍndice de rezago...\nÍndice de rezago...\nÍndice de rezago...\nÍndice de rezago...\nGrado de rezago...\nÍndice de rezago...\nÍndice de rezago...\nÍndice de rezago...\nÍndice de rezago...\nÍndice de rezago...\nGrado de rezago...\nÍndice de rezago...\nÍndice de rezago...\nÍndice de rezago...\nÍndice de rezago...\nGeometrías con grado...\nRezago educativo...\nSocial\n Twitter\n Facebook\n\nIndicadores del índice de rezago social por Municipio, 2020.\n\nDescargar\nInformación adicional\nCampo\tValor\nÚltima actualización de los datos\t12 de marzo de 2025\nÚltima actualización de los metadatos\t13 de noviembre de 2026\nCreado\t12 de marzo de 2025\nFormato\tCSV\nLicencia\tCreative Commons Attribution 4.0\nTamaño\t418,5 KiB\nId de la base de datos\t862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c\nId del grupo de datos\tef697817-92a9-4937-8323-c08dda8bd00f\nEnlaces\nDatos\nPublicaciones\nPortal de Obligaciones de Transparencia\nPNT\nINAI\nAlerta\nDenuncia\n¿Qué es gob.mx?\n\nEs el portal único de trámites, información y participación ciudadana. Leer más\n\nAdministraciones anteriores\nDeclaración de Accesibilidad\nMarco jurídico\nPolítica de seguridad\nTérminos y Condiciones\nAviso de privacidad\nAviso de privacidad simplificado\nMapa de sitio\nDenuncia contra servidores públicos\n\nSíguenos en",
+  "titulo": "Base de datos - datos.gob.mx",
+  "url": "https://web.archive.org/web/20261114035133/https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c"
+}

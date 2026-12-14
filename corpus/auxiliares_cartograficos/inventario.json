@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "categoria": "auxiliares_cartograficos",
+  "fecha_respaldo_utc": "2026-11-14T03:35:15.067229+00:00",
+  "commit_repositorio_origen": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+  "copia_de_bytes_originales": true,
+  "datos_nuevos_generados": false,
+  "archivos": [
+    {
+      "ruta": "datos/mexico.json",
+      "tipo": "copia_integra_local",
+      "rol": "activo_cartografico_derivado_utilizado",
+      "fuente_repositorio": "lakehouse/sitio/mapa-base/mexico.json",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 117282,
+      "sha256": "966a79a67a1df5936c132203e861d429a4ccffae06c441e77feb7ce9bfef2bd3",
+      "licencia_datos": "Dominio publico, segun declaracion conservada del repositorio; Natural Earth 5.1.2"
+    },
+    {
+      "ruta": "fuentes/lakehouse/etl/mapa_base.py",
+      "tipo": "copia_integra_local",
+      "rol": "generador_y_especificacion_de_insumos",
+      "fuente_repositorio": "lakehouse/etl/mapa_base.py",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 7980,
+      "sha256": "e29e7d8c6a2e130f61bec7a2cafd904e7bc890fe8a1ab894c469ce0d721d758c"
+    },
+    {
+      "ruta": "fuentes/lakehouse/etl/comun.py",
+      "tipo": "copia_integra_local",
+      "rol": "definicion_original_de_rutas_importadas_por_generador",
+      "fuente_repositorio": "lakehouse/etl/comun.py",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 3499,
+      "sha256": "fe0a5cffcb5793fa42d9d8a95476322519cd28cbe24ce513f0c680f9eed2af4e"
+    },
+    {
+      "ruta": "fuentes/lakehouse/sitio/mapa-teselas.js",
+      "tipo": "copia_integra_local",
+      "rol": "consumidor_respaldo_minimo_incrustado_y_atribuciones",
+      "fuente_repositorio": "lakehouse/sitio/mapa-teselas.js",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 75399,
+      "sha256": "e90eb0276320cbfecba9d7be991b9612cff8774e3f735e10d6bc36cde5416059"
+    },
+    {
+      "ruta": "creditos/README_original.md",
+      "tipo": "copia_integra_local",
+      "rol": "creditos_y_licencias_del_repositorio",
+      "fuente_repositorio": "README.md",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 9917,
+      "sha256": "6549d0765f03911222f607257920946eec2c3a4179af36e2a0d1f93a78bdc4be"
+    },
+    {
+      "ruta": "creditos/LICENSE_original.md",
+      "tipo": "copia_integra_local",
+      "rol": "licencia_MIT_y_creditos_humanos_del_codigo",
+      "fuente_repositorio": "LICENSE.md",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 1166,
+      "sha256": "8e728051532cf0e6081f9eac83bf06141c321f31323bc86b6b2106953f030419"
+    },
+    {
+      "ruta": "creditos/leaflet-LICENSE.txt",
+      "tipo": "copia_integra_local",
+      "rol": "licencia_del_visor_Leaflet_ya_incluido_en_sitio",
+      "fuente_repositorio": "lakehouse/sitio/vendor/leaflet-LICENSE.txt",
+      "commit_fuente": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+      "bytes": 1369,
+      "sha256": "bbc959aaef7488b38942e7f05cfd1244351f8bce54261951ea17dd7cf60f894b"
+    },
+    {
+      "ruta": "original_inputs/ne_10m_admin_0_countries.geojson",
+      "tipo": "original_publicador_descargado",
+      "rol": "insumo_Natural_Earth_fijado_realmente_usado_por_mapa_base",
+      "origen_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+      "nombre_original": "ne_10m_admin_0_countries.geojson",
+      "indice_parte": 1,
+      "cantidad_partes": 1,
+      "bytes": 13287234,
+      "sha256": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
+      "sha256_original": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
+      "licencia_datos": "Dominio publico, segun declaracion original conservada; Natural Earth 5.1.2"
+    },
+    {
+      "ruta": "original_inputs/ne_10m_admin_1_states_provinces_lines.geojson.part001",
+      "tipo": "fragmento_binario_de_original_publicador",
+      "rol": "insumo_Natural_Earth_fijado_realmente_usado_por_mapa_base",
+      "origen_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces_lines.geojson",
+      "nombre_original": "ne_10m_admin_1_states_provinces_lines.geojson",
+      "indice_parte": 1,
+      "cantidad_partes": 2,
+      "bytes": 20000000,
+      "sha256": "3830788ee9cb3e8f91020dbcf51d119a5e80f2006e427fb830725466a37b6d04",
+      "sha256_original": "1a1f30ccaaf4cc9c4bde34266f0b8cbb955d3a4cf254b756912255f2ec7c75b6",
+      "licencia_datos": "Dominio publico, segun declaracion original conservada; Natural Earth 5.1.2"
+    },
+    {
+      "ruta": "original_inputs/ne_10m_admin_1_states_provinces_lines.geojson.part002",
+      "tipo": "fragmento_binario_de_original_publicador",
+      "rol": "insumo_Natural_Earth_fijado_realmente_usado_por_mapa_base",
+      "origen_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces_lines.geojson",
+      "nombre_original": "ne_10m_admin_1_states_provinces_lines.geojson",
+      "indice_parte": 2,
+      "cantidad_partes": 2,
+      "bytes": 1092537,
+      "sha256": "6f8cefe360ec7b42cd4a00199cd6c70659b2f92d2fa1d6e1b344735954d8e860",
+      "sha256_original": "1a1f30ccaaf4cc9c4bde34266f0b8cbb955d3a4cf254b756912255f2ec7c75b6",
+      "licencia_datos": "Dominio publico, segun declaracion original conservada; Natural Earth 5.1.2"
+    },
+    {
+      "ruta": "original_inputs/ne_10m_admin_1_label_points.geojson",
+      "tipo": "original_publicador_descargado",
+      "rol": "insumo_Natural_Earth_fijado_realmente_usado_por_mapa_base",
+      "origen_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_label_points.geojson",
+      "nombre_original": "ne_10m_admin_1_label_points.geojson",
+      "indice_parte": 1,
+      "cantidad_partes": 1,
+      "bytes": 4384744,
+      "sha256": "73b90ea0d39cbc081bb9d993510e1fc6410dcc7f07c945a2aa725b70427d6854",
+      "sha256_original": "73b90ea0d39cbc081bb9d993510e1fc6410dcc7f07c945a2aa725b70427d6854",
+      "licencia_datos": "Dominio publico, segun declaracion original conservada; Natural Earth 5.1.2"
+    },
+    {
+      "ruta": "creditos/natural_earth_terminos.html",
+      "tipo": "copia_integra_de_evidencia_licencia",
+      "rol": "DOM_renderizado_de_terminos_oficiales_Natural_Earth",
+      "fuente_corpus": "licencias/natural_earth_terminos.html",
+      "url_procedencia": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "bytes": 38036,
+      "sha256": "d49e0ef32c2482ee42f723c5a14c40bdb5301c098aff5e63b165493b2f382c0c"
+    },
+    {
+      "ruta": "creditos/natural_earth_terminos.jpg",
+      "tipo": "copia_integra_de_evidencia_licencia",
+      "rol": "captura_real_de_pagina_oficial_de_terminos_Natural_Earth",
+      "fuente_corpus": "licencias/natural_earth_terminos.jpg",
+      "url_procedencia": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "bytes": 106031,
+      "sha256": "019069f96122206e80b12842725afbbb250d60e7658e676c611f61cee21edb7f"
+    },
+    {
+      "ruta": "README.md",
+      "tipo": "documentacion_de_respaldo_nueva",
+      "bytes": 2783,
+      "sha256": "610baba490df53f6f90fbaf94e76fc67266de4227c56b4ae92b9b4894adf8262"
+    },
+    {
+      "ruta": "procedencia.json",
+      "tipo": "documentacion_de_respaldo_nueva",
+      "bytes": 11957,
+      "sha256": "bc8880d3116511a06806a1f4db8df5c3f48eb7c4087126403aba7ba5f11fde71"
+    }
+  ],
+  "total_archivos_inventariados": 15,
+  "total_bytes_inventariados": 39139934,
+  "nota": "El inventario no se incluye en su propia lista. Se distinguen copias locales, originales recuperados, fragmentos binarios exactos y documentacion nueva. originales_cartograficos fija el orden de concatenacion y la identidad de cada original.",
+  "originales_cartograficos": [
+    {
+      "nombre": "ne_10m_admin_0_countries.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+      "bytes": 13287234,
+      "sha256": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
+      "partes": [
+        "original_inputs/ne_10m_admin_0_countries.geojson"
+      ]
+    },
+    {
+      "nombre": "ne_10m_admin_1_states_provinces_lines.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces_lines.geojson",
+      "bytes": 21092537,
+      "sha256": "1a1f30ccaaf4cc9c4bde34266f0b8cbb955d3a4cf254b756912255f2ec7c75b6",
+      "partes": [
+        "original_inputs/ne_10m_admin_1_states_provinces_lines.geojson.part001",
+        "original_inputs/ne_10m_admin_1_states_provinces_lines.geojson.part002"
+      ]
+    },
+    {
+      "nombre": "ne_10m_admin_1_label_points.geojson",
+      "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_label_points.geojson",
+      "bytes": 4384744,
+      "sha256": "73b90ea0d39cbc081bb9d993510e1fc6410dcc7f07c945a2aa725b70427d6854",
+      "partes": [
+        "original_inputs/ne_10m_admin_1_label_points.geojson"
+      ]
+    }
+  ],
+  "fecha_recuperacion_originales_utc": "2026-11-14T03:59:24.212915+00:00"
+}

@@ -1,0 +1,39 @@
+{
+  "metodo": "Descarga HTTP directa del enlace CSV de la ficha archivada2025; sin visor, sin SavePageNow y sin consultar datos vivos",
+  "url_solicitada": "https://web.archive.org/web/20250516010954id_/https://www.datos.gob.mx/dataset/ef697817-92a9-4937-8323-c08dda8bd00f/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/download/irs_municipal_2020.csv",
+  "consulta_inicio_utc": "2026-11-16T05:09:31.089135+00:00",
+  "respuestas": [
+    {
+      "url": "https://web.archive.org/web/20250516010954id_/https://www.datos.gob.mx/dataset/ef697817-92a9-4937-8323-c08dda8bd00f/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/download/irs_municipal_2020.csv",
+      "http_status": 302,
+      "curl_exit": 0,
+      "error": "",
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "content-length": "0",
+        "location": "https://web.archive.org/web/20250515115823id_/https://www.datos.gob.mx/dataset/ef697817-92a9-4937-8323-c08dda8bd00f/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/download/irs_municipal_2020.csv"
+      }
+    },
+    {
+      "url": "https://web.archive.org/web/20250515115823id_/https://www.datos.gob.mx/dataset/ef697817-92a9-4937-8323-c08dda8bd00f/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/download/irs_municipal_2020.csv",
+      "http_status": 200,
+      "curl_exit": 0,
+      "error": "",
+      "headers": {
+        "content-type": "text/csv",
+        "content-length": "428572",
+        "memento-datetime": "Thu, 15 May 2025 11:58:23 GMT"
+      }
+    }
+  ],
+  "bytes_esperados": 428572,
+  "sha256_esperado": "0103c1856ec61d9148e1f995b9f4cfebf27c7963749999a9a437e4b4d80491b1",
+  "coincide_original": true,
+  "fecha_captura_servida_utc": "2025-05-15T11:58:23+00:00",
+  "url_final": "https://web.archive.org/web/20250515115823id_/https://www.datos.gob.mx/dataset/ef697817-92a9-4937-8323-c08dda8bd00f/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/download/irs_municipal_2020.csv",
+  "bytes_recibidos": 428572,
+  "sha256_recibido": "0103c1856ec61d9148e1f995b9f4cfebf27c7963749999a9a437e4b4d80491b1",
+  "archivo_externo": "@cache/coneval_alternativa/20261116T050931Z/respuesta_1.bin",
+  "consulta_fin_utc": "2026-11-16T05:09:33.054048+00:00",
+  "consulta_fin_local": "2026-11-15T23:09:33.061403-06:00"
+}

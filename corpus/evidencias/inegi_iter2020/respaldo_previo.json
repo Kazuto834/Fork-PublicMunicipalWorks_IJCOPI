@@ -1,0 +1,35 @@
+{
+  "origen_registros": "Data_Warehouse_IJCOPI/corpus/wayback.json",
+  "original_verificado": {
+    "bytes": 36615814,
+    "sha256": "9342fdbd45bda5897f2b827a12904843b6f8fb85d4e72da299e09e4d2422ab60"
+  },
+  "registros": [
+    {
+      "id": "inegi_iter2020_descarga_existente",
+      "fuentes": [
+        "inegi_iter2020"
+      ],
+      "url_solicitada": "https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip",
+      "estado": "existente",
+      "url_permanente": "http://web.archive.org/web/20260915090611/https://www.inegi.org.mx/contenidos/programas/ccpv/2020/datosabiertos/iter/iter_00_cpv2020_csv.zip",
+      "fecha_archivo_utc": "2026-09-15T09:06:11Z",
+      "evidencia_local": "evidencias/inegi_iter2020/respaldo_previo.json",
+      "verificacion_bytes_remotos": false,
+      "nota": "Registro previo del corpus Data_Warehouse_IJCOPI, comprobado por su API 2026-11-14T00:19:01Z; no creado en este encargo."
+    },
+    {
+      "id": "inegi_iter2020_programa_existente",
+      "fuentes": [
+        "inegi_iter2020"
+      ],
+      "url_solicitada": "https://www.inegi.org.mx/programas/ccpv/2020/",
+      "estado": "existente",
+      "url_permanente": "http://web.archive.org/web/20261109054125/https://www.inegi.org.mx/programas/ccpv/2020/",
+      "fecha_archivo_utc": "2026-11-09T05:41:25Z",
+      "evidencia_local": "evidencias/inegi_iter2020/respaldo_previo.json",
+      "verificacion_bytes_remotos": false,
+      "nota": "Registro previo del corpus Data_Warehouse_IJCOPI, comprobado por su API 2026-11-14T00:22:07Z; no creado en este encargo."
+    }
+  ]
+}

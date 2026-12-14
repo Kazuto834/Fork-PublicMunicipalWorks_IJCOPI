@@ -1,0 +1,127 @@
+{
+  "metodo": "HTTP HEAD secuencial; no descarga de payload ni guardado de capturas; una cabecera no prueba integridad",
+  "registros": [
+    {
+      "id": "shcp_ef2022",
+      "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+      "url_solicitada": "https://web.archive.org/web/20261114034736id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+      "inicio_utc": "2026-11-16T04:13:03.178743+00:00",
+      "bytes_original": 103837470,
+      "sha256_original": "812ce8960096c8c80e4a8b496e0bfd84779f28bb6dddda909318c195f7b54b56",
+      "respuestas": [
+        {
+          "url": "https://web.archive.org/web/20261114034736id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+          "http_status": 302,
+          "curl_exit": 0,
+          "error": "",
+          "headers": {
+            "content-type": "text/plain; charset=utf-8",
+            "content-length": "0",
+            "location": "https://web.archive.org/web/20230605153609id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip"
+          }
+        },
+        {
+          "url": "https://web.archive.org/web/20230605153609id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+          "http_status": 200,
+          "curl_exit": 0,
+          "error": "",
+          "headers": {
+            "content-type": "application/zip",
+            "content-length": "91131578",
+            "memento-datetime": "Mon, 05 Jun 2023 15:36:09 GMT"
+          }
+        }
+      ],
+      "resultado": "Versión de tamaño distinto: no se repite descarga",
+      "verificacion_bytes_remotos": false,
+      "url_final": "https://web.archive.org/web/20230605153609id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+      "consulta_fin_utc": "2026-11-16T04:13:08.313251+00:00",
+      "consulta_fin_local": "2026-11-15T22:13:08.316249-06:00"
+    },
+    {
+      "id": "shcp_ef2023",
+      "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2023/ef2023.zip",
+      "url_solicitada": "https://web.archive.org/web/20261114034911id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2023/ef2023.zip",
+      "inicio_utc": "2026-11-16T04:13:23.318004+00:00",
+      "bytes_original": 139189201,
+      "sha256_original": "354f2a4a8560b0bef3b3718be7bc0d8a2efbd46c1111f94d0b50e25055de1df9",
+      "respuestas": [
+        {
+          "url": "https://web.archive.org/web/20261114034911id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2023/ef2023.zip",
+          "http_status": 404,
+          "curl_exit": 0,
+          "error": "",
+          "headers": {
+            "content-type": "text/html"
+          }
+        }
+      ],
+      "resultado": "HTTP404 de la captura solicitada",
+      "verificacion_bytes_remotos": false,
+      "url_final": "https://web.archive.org/web/20261114034911id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2023/ef2023.zip",
+      "consulta_fin_utc": "2026-11-16T04:13:23.930429+00:00",
+      "consulta_fin_local": "2026-11-15T22:13:23.930429-06:00"
+    },
+    {
+      "id": "shcp_ef2024",
+      "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+      "url_solicitada": "https://web.archive.org/web/20261114034914id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+      "inicio_utc": "2026-11-16T04:13:38.931968+00:00",
+      "bytes_original": 58391226,
+      "sha256_original": "63656106a607d59fcf74e92574a95ac46c44b2beef7d328acf4959e416f39c34",
+      "respuestas": [
+        {
+          "url": "https://web.archive.org/web/20261114034914id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+          "http_status": 302,
+          "curl_exit": 0,
+          "error": "",
+          "headers": {
+            "content-type": "text/plain; charset=utf-8",
+            "content-length": "0",
+            "location": "https://web.archive.org/web/20250114215832id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip"
+          }
+        },
+        {
+          "url": "https://web.archive.org/web/20250114215832id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+          "http_status": 200,
+          "curl_exit": 0,
+          "error": "",
+          "headers": {
+            "content-type": "application/zip",
+            "content-length": "44097311",
+            "memento-datetime": "Tue, 14 Jan 2025 21:58:32 GMT"
+          }
+        }
+      ],
+      "resultado": "Versión de tamaño distinto: no se repite descarga",
+      "verificacion_bytes_remotos": false,
+      "url_final": "https://web.archive.org/web/20250114215832id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2024/ef2024.zip",
+      "consulta_fin_utc": "2026-11-16T04:13:40.975685+00:00",
+      "consulta_fin_local": "2026-11-15T22:13:40.975685-06:00"
+    },
+    {
+      "id": "shcp_ef2025",
+      "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2025/ef2025.zip",
+      "url_solicitada": "https://web.archive.org/web/20261114034916id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2025/ef2025.zip",
+      "inicio_utc": "2026-11-16T04:13:55.977590+00:00",
+      "bytes_original": 23653848,
+      "sha256_original": "8ea8f91a96760332697a4ef4d1d7c0bd74a919c20fe1a9a58c9eb5bb9b765c2e",
+      "respuestas": [
+        {
+          "url": "https://web.archive.org/web/20261114034916id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2025/ef2025.zip",
+          "http_status": 404,
+          "curl_exit": 0,
+          "error": "",
+          "headers": {
+            "content-type": "text/html"
+          }
+        }
+      ],
+      "resultado": "HTTP404 de la captura solicitada",
+      "verificacion_bytes_remotos": false,
+      "url_final": "https://web.archive.org/web/20261114034916id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2025/ef2025.zip",
+      "consulta_fin_utc": "2026-11-16T04:13:56.556814+00:00",
+      "consulta_fin_local": "2026-11-15T22:13:56.556814-06:00"
+    }
+  ]
+}

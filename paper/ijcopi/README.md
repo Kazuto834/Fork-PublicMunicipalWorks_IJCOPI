@@ -1,6 +1,15 @@
 # Manuscrito de obras públicas para IJCOPI
 
-- [Paper37_IJCOPI_v1_extendida.docx](Paper37_IJCOPI_v1_extendida.docx): versión vigente para revisión de autores.
+## Estado actual
+
+La v12 del artículo 37 se envió a IJCOPI el **27 de noviembre de 2026**, en la sección
+**ICOKG 2026**. La revista acusó recibo. El [registro del envío](envios/2026-11-27_v12/README.md)
+identifica la versión de Word y PDF entregada para revisión a ciegas. La recepción no equivale a aceptación.
+
+## Historial de elaboración
+
+
+- [Paper37_IJCOPI_v1_extendida.docx](Paper37_IJCOPI_v1_extendida.docx): borrador histórico para revisión de autores.
 - [Paper37_IJCOPI_v0_fiel.docx](Paper37_IJCOPI_v0_fiel.docx): base congelada para comparar la extensión; no modificar.
 
 Ambos Word se copiaron sin cambios desde `PublicMunicipalWorks_DWH/paper/ijcopi/`,
@@ -193,7 +202,7 @@ autorización expresa de Gabriel. Se comprueban los enlaces y tags de Springer;
 si un portal externo no responde, se registra la incidencia y se verifica aparte
 el identificador DOI, sin modificar los enlaces del capítulo.
 
-Al clonar este repositorio se recuperan ambos Word. Para regenerarlos se necesitan
+Un clon recupera los dos Word históricos descritos arriba. Para regenerarlos se necesitan
 también el proyecto original, sus instrucciones y dependencias para la generación
 histórica; la revisión incremental indicada arriba se reproduce desde este repositorio.
 Git solo recupera archivos

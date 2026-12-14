@@ -1,0 +1,11 @@
+{
+  "id": "coneval_irs2020",
+  "estado": "verificado_descargado_sesion_edge",
+  "url_manifiesto": "https://www.datos.gob.mx/dataset/ef697817-92a9-4937-8323-c08dda8bd00f/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/download/irs_municipal_2020.csv",
+  "url_recuperacion": "https://repodatos.atdt.gob.mx/api_update/coneval/rezago_social/irs_municipal_2020.csv",
+  "pagina_oficial": "https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c",
+  "fecha_utc": "2026-11-14T03:46:44.904168+00:00",
+  "bytes": 428572,
+  "sha256": "0103c1856ec61d9148e1f995b9f4cfebf27c7963749999a9a437e4b4d80491b1",
+  "nota": "Descargado mediante enlace visible en la ficha oficial, usando sesion Edge del usuario; curl403 no se acepto"
+}

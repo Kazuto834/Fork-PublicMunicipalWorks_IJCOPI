@@ -1,0 +1,15 @@
+{
+  "inicio_utc": "2026-11-14T18:41:01.294Z",
+  "observado_utc": "2026-11-14T18:41:04.558Z",
+  "error_navegacion": "",
+  "iframes": [
+    {
+      "src": "https://web.archive.org/web/20261114035048if_/https://repodatos.atdt.gob.mx/api_update/coneval/rezago_social/irs_municipal_2020.csv",
+      "title": ""
+    }
+  ],
+  "links": [],
+  "texto": "",
+  "titulo": "Wayback Machine",
+  "url": "https://web.archive.org/web/20261114035048/https://repodatos.atdt.gob.mx/api_update/coneval/rezago_social/irs_municipal_2020.csv"
+}

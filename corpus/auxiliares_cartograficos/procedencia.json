@@ -1,0 +1,234 @@
+{
+  "version": 1,
+  "categoria": "auxiliares_cartograficos",
+  "fecha_respaldo_utc": "2026-11-14T03:35:15.067229+00:00",
+  "commit_repositorio_origen": "3f8789d60a517428b4f1ffb94dfc4ced7569c180",
+  "sin_descargas_nuevas": false,
+  "fuente_del_activo_conservado": "Natural Earth 5.1.2 (public domain)",
+  "evidencia_local_licencia": [
+    "datos/mexico.json: propiedad fuente",
+    "fuentes/lakehouse/etl/mapa_base.py: docstring y propiedad fuente",
+    "creditos/README_original.md: Credit and licences",
+    "creditos/natural_earth_terminos.html: DOM renderizado de la pagina oficial de terminos",
+    "creditos/natural_earth_terminos.jpg: captura real de la misma pagina oficial"
+  ],
+  "originales_geograficos_declarados": [
+    {
+      "nombre": "ne_10m_admin_0_countries.geojson",
+      "url_declarada_en_generador": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+      "bytes_esperados": 13287234,
+      "sha256_esperado": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255",
+      "estado_en_respaldo": "original_conservado_entero",
+      "nota": "Descargado exclusivamente de la URL fijada en el generador, con verificacion TLS normal. Tamano y SHA-256 originales comprobados; el original completo permanece tambien en la cache externa.",
+      "cache_original_completo_externo": "[ruta local de caché omitida]",
+      "representacion": {
+        "tipo": "entero",
+        "partes": [
+          {
+            "ruta": "original_inputs/ne_10m_admin_0_countries.geojson",
+            "bytes": 13287234,
+            "sha256": "239eec57ac17f100a11e2536cffc56752c318b50ae765b0918ff7aab4ce8f255"
+          }
+        ]
+      },
+      "recuperacion": {
+        "url_solicitada": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "url_final": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_0_countries.geojson",
+        "estado_http": 200,
+        "fecha_recuperacion_utc": "2026-11-14T03:56:55.331445+00:00",
+        "tls": "validacion_estandar_de_certificado_y_hostname",
+        "cabeceras": {
+          "Connection": "close",
+          "Content-Length": "13287234",
+          "Cache-Control": "max-age=300",
+          "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+          "Content-Type": "text/plain; charset=utf-8",
+          "ETag": "\"29a8db66bcd9dea3242dd9a498577600298b5adb8405975637c45fb806b40916\"",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "deny",
+          "X-XSS-Protection": "1; mode=block",
+          "X-GitHub-Request-Id": "E046:3E93F7:163DE3:266D4F:6AF7DAB8",
+          "x-github-edge-region": "iad",
+          "Accept-Ranges": "bytes",
+          "Date": "Sat, 14 Nov 2026 03:56:55 GMT",
+          "Via": "1.1 varnish",
+          "X-Served-By": "cache-dfw-ktki8620067-DFW",
+          "X-Cache": "HIT",
+          "X-Cache-Hits": "0",
+          "X-Timer": "S1794628615.254924,VS0,VE62",
+          "Vary": "Authorization,Accept-Encoding",
+          "Access-Control-Allow-Origin": "*",
+          "Cross-Origin-Resource-Policy": "cross-origin",
+          "X-Fastly-Request-ID": "1b90d0ab6a3a6b501bf2f86cb9fe3461f5870591",
+          "Expires": "Sat, 14 Nov 2026 04:01:55 GMT",
+          "Source-Age": "0"
+        }
+      }
+    },
+    {
+      "nombre": "ne_10m_admin_1_states_provinces_lines.geojson",
+      "url_declarada_en_generador": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces_lines.geojson",
+      "bytes_esperados": 21092537,
+      "sha256_esperado": "1a1f30ccaaf4cc9c4bde34266f0b8cbb955d3a4cf254b756912255f2ec7c75b6",
+      "estado_en_respaldo": "original_conservado_en_fragmentos_binarios",
+      "nota": "Descargado exclusivamente de la URL fijada en el generador, con verificacion TLS normal. Tamano y SHA-256 originales comprobados; el original completo permanece tambien en la cache externa.",
+      "cache_original_completo_externo": "[ruta local de caché omitida]",
+      "representacion": {
+        "tipo": "fragmentos_binarios",
+        "partes": [
+          {
+            "ruta": "original_inputs/ne_10m_admin_1_states_provinces_lines.geojson.part001",
+            "bytes": 20000000,
+            "sha256": "3830788ee9cb3e8f91020dbcf51d119a5e80f2006e427fb830725466a37b6d04"
+          },
+          {
+            "ruta": "original_inputs/ne_10m_admin_1_states_provinces_lines.geojson.part002",
+            "bytes": 1092537,
+            "sha256": "6f8cefe360ec7b42cd4a00199cd6c70659b2f92d2fa1d6e1b344735954d8e860"
+          }
+        ]
+      },
+      "recuperacion": {
+        "url_solicitada": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces_lines.geojson",
+        "url_final": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces_lines.geojson",
+        "estado_http": 200,
+        "fecha_recuperacion_utc": "2026-11-14T03:58:37.514528+00:00",
+        "tls": "validacion_estandar_de_certificado_y_hostname",
+        "cabeceras": {
+          "Connection": "close",
+          "Content-Length": "21092537",
+          "Cache-Control": "max-age=300",
+          "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+          "Content-Type": "text/plain; charset=utf-8",
+          "ETag": "\"933305e549387f145ed7410f379021122b7e7cc24705ae881bc5b135a2bf998e\"",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "deny",
+          "X-XSS-Protection": "1; mode=block",
+          "X-GitHub-Request-Id": "906A:215B3E:2AE495:3A3AD6:6AF7DC6D",
+          "x-github-edge-region": "iad",
+          "Accept-Ranges": "bytes",
+          "Date": "Sat, 14 Nov 2026 03:58:37 GMT",
+          "Via": "1.1 varnish",
+          "X-Served-By": "cache-dfw-ktki8620069-DFW",
+          "X-Cache": "MISS",
+          "X-Cache-Hits": "0",
+          "X-Timer": "S1794628717.064680,VS0,VE428",
+          "Vary": "Authorization,Accept-Encoding",
+          "Access-Control-Allow-Origin": "*",
+          "Cross-Origin-Resource-Policy": "cross-origin",
+          "X-Fastly-Request-ID": "d3a5d519092eaaf22a6a2f10f1e547751910d672",
+          "Expires": "Sat, 14 Nov 2026 04:03:37 GMT",
+          "Source-Age": "0"
+        }
+      }
+    },
+    {
+      "nombre": "ne_10m_admin_1_label_points.geojson",
+      "url_declarada_en_generador": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_label_points.geojson",
+      "bytes_esperados": 4384744,
+      "sha256_esperado": "73b90ea0d39cbc081bb9d993510e1fc6410dcc7f07c945a2aa725b70427d6854",
+      "estado_en_respaldo": "original_conservado_entero",
+      "nota": "Descargado exclusivamente de la URL fijada en el generador, con verificacion TLS normal. Tamano y SHA-256 originales comprobados; el original completo permanece tambien en la cache externa.",
+      "cache_original_completo_externo": "[ruta local de caché omitida]",
+      "representacion": {
+        "tipo": "entero",
+        "partes": [
+          {
+            "ruta": "original_inputs/ne_10m_admin_1_label_points.geojson",
+            "bytes": 4384744,
+            "sha256": "73b90ea0d39cbc081bb9d993510e1fc6410dcc7f07c945a2aa725b70427d6854"
+          }
+        ]
+      },
+      "recuperacion": {
+        "url_solicitada": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_label_points.geojson",
+        "url_final": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_label_points.geojson",
+        "estado_http": 200,
+        "fecha_recuperacion_utc": "2026-11-14T03:56:55.631295+00:00",
+        "tls": "validacion_estandar_de_certificado_y_hostname",
+        "cabeceras": {
+          "Connection": "close",
+          "Content-Length": "4384744",
+          "Cache-Control": "max-age=300",
+          "Content-Security-Policy": "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+          "Content-Type": "text/plain; charset=utf-8",
+          "ETag": "\"bb602e0f3bdb043117788fcec6d1d8516fc1e837dc9d3a2f07386bb4989490a5\"",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Content-Type-Options": "nosniff",
+          "X-Frame-Options": "deny",
+          "X-XSS-Protection": "1; mode=block",
+          "X-GitHub-Request-Id": "99A6:56927:2C078E:3B507E:6AF7DC06",
+          "x-github-edge-region": "iad",
+          "Accept-Ranges": "bytes",
+          "Date": "Sat, 14 Nov 2026 03:56:55 GMT",
+          "Via": "1.1 varnish",
+          "X-Served-By": "cache-dfw-ktki8620071-DFW",
+          "X-Cache": "MISS",
+          "X-Cache-Hits": "0",
+          "X-Timer": "S1794628615.251435,VS0,VE327",
+          "Vary": "Authorization,Accept-Encoding",
+          "Access-Control-Allow-Origin": "*",
+          "Cross-Origin-Resource-Policy": "cross-origin",
+          "X-Fastly-Request-ID": "e1751b02f238aa2f226c5068d3aefc714ec5225c",
+          "Expires": "Sat, 14 Nov 2026 04:01:55 GMT",
+          "Source-Age": "0"
+        }
+      }
+    }
+  ],
+  "transformacion_declarada": {
+    "seleccion_pais": "MEX",
+    "estados": 32,
+    "cuantizacion": 100000,
+    "tolerancia_metros": 150,
+    "islas_minimas_km2": 2.0,
+    "respaldo_minimo_metros": {
+      "ciudad": 3000,
+      "limite": 5000
+    },
+    "renombrado": {
+      "Distrito Federal": "Ciudad de Mexico"
+    }
+  },
+  "limites": [
+    "El activo compacto es un derivado local preexistente; se conserva aparte de los tres GeoJSON originales recuperados.",
+    "Se recuperaron exactamente los tres insumos fijados por mapa_base.py; cada uno coincide con su tamano y SHA-256 originales declarados. No se descargaron otras capas ni teselas.",
+    "El insumo de 21,092,537 bytes se conserva en dos fragmentos binarios de 20,000,000 y 1,092,537 bytes. La concatenacion ordenada restaura exactamente el original; el verificador comprueba su SHA-256 sin crear otro archivo.",
+    "La cache externa conserva los tres originales completos; su presencia no es necesaria para verificar la copia portable del corpus.",
+    "Se conserva el modulo consumidor completo porque contiene un segundo respaldo minimo incrustado y las atribuciones de proveedores; no se han descargado teselas de esos proveedores.",
+    "La licencia Leaflet se conserva como contexto del visor; los recursos del visor permanecen en lakehouse/sitio/vendor/."
+  ],
+  "descargas_limitadas_a_insumos_fijados_en_generador": true,
+  "fecha_recuperacion_originales_utc": "2026-11-14T03:59:24.212915+00:00",
+  "cache_originales_recuperados": "[ruta local de caché omitida]",
+  "rutas_cache_inspeccionadas_antes_de_recuperacion": [
+    "[ruta local de caché omitida]",
+    "[ruta local de caché omitida]",
+    "[ruta local de caché omitida]",
+    "[ruta local de caché omitida]"
+  ],
+  "evidencia_licencia_oficial": {
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "consulta_documentada": "Pagina oficial visitada en Microsoft Edge; DOM renderizado y captura real preservados en corpus/licencias y copiados aqui sin cambios.",
+    "licencia_datos_declarada": "public domain",
+    "autores_principales_declarados": [
+      "Tom Patterson",
+      "Nathaniel Vaughn Kelso"
+    ],
+    "fecha_copia_evidencia_utc": "2026-11-14T04:05:37.638857+00:00",
+    "archivos": [
+      {
+        "ruta": "creditos/natural_earth_terminos.html",
+        "bytes": 38036,
+        "sha256": "d49e0ef32c2482ee42f723c5a14c40bdb5301c098aff5e63b165493b2f382c0c"
+      },
+      {
+        "ruta": "creditos/natural_earth_terminos.jpg",
+        "bytes": 106031,
+        "sha256": "019069f96122206e80b12842725afbbb250d60e7658e676c611f61cee21edb7f"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "coneval_recurso",
+  "url_calendario_solicitada": "https://web.archive.org/web/*/https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c",
+  "consultado_utc": "2026-11-16T04:29:36.890Z",
+  "tipo_respaldo": "consulta_calendario_no_equivale_a_abrir_snapshot",
+  "enlaces_capturas": [
+    {
+      "texto": "May 16, 2025",
+      "url": "https://web.archive.org/web/20250516010954/https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c"
+    },
+    {
+      "texto": "November 14, 2026",
+      "url": "https://web.archive.org/web/20261114035133/https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c"
+    }
+  ],
+  "resumen": "Saved 2 times between May 16, 2025 and November 14, 2026.",
+  "url_final": "https://web.archive.org/web/20260000000000*/https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c"
+}

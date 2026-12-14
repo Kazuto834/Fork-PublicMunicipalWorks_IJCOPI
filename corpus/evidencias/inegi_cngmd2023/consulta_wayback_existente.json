@@ -1,0 +1,15 @@
+{
+  "url_consulta": "https://archive.org/wayback/available?url=https%3A%2F%2Fwww.inegi.org.mx%2Fprogramas%2Fcngmd%2F2023%2F",
+  "fecha_consulta_utc": "2026-11-14T04:00:23.683Z",
+  "respuesta": {
+    "url": "https://www.inegi.org.mx/programas/cngmd/2023/",
+    "archived_snapshots": {
+      "closest": {
+        "status": "200",
+        "available": true,
+        "url": "http://web.archive.org/web/20261012155440/https://www.inegi.org.mx/PROGRAMAS/CNGMD/2023/",
+        "timestamp": "20261012155440"
+      }
+    }
+  }
+}

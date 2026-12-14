@@ -1,0 +1,45 @@
+{
+  "controles_visibles": [
+    {
+      "texto": "",
+      "tipo": "BUTTON"
+    }
+  ],
+  "tablas": [
+    {
+      "ajax": "/datatables/ajax/8f69861c-8422-4e68-8543-fb932062eab4",
+      "encabezados": [
+        "_id",
+        "clave_entidad",
+        "entidad_federativa",
+        "clave_municipio",
+        "municipio",
+        "poblacion",
+        "i_analf",
+        "i_asistesc",
+        "i_edbasinc",
+        "i_sdsalud",
+        "i_ptierra",
+        "i_nosan",
+        "i_noagua",
+        "i_nodren",
+        "i_noelec",
+        "i_nolav",
+        "i_noref",
+        "irs",
+        "grs",
+        "lugar",
+        "entidad",
+        "colspacer"
+      ],
+      "filas_datos": 0,
+      "id": "dtprv"
+    }
+  ],
+  "texto_visible": "",
+  "titulo": "Rezago social—Índice de rezago social por Municipio, 2020 - datos.gob.mx",
+  "url_final": "https://web.archive.org/web/20261114035134/https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/view/8f69861c-8422-4e68-8543-fb932062eab4",
+  "url_solicitada": "https://web.archive.org/web/20261114035134/https://www.datos.gob.mx/dataset/rezago_social/resource/862d0ad7-3c26-46dd-8e0d-7f2c49c88d1c/view/8f69861c-8422-4e68-8543-fb932062eab4",
+  "consulta_utc": "2026-11-16T05:04:17.416Z",
+  "resultado": "Estructura de tabla conservada;0filas de datos y texto visible vacío. No se confirma visor funcional."
+}

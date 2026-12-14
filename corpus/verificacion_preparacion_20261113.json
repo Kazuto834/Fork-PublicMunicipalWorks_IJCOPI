@@ -1,0 +1,673 @@
+{
+  "version_esquema": 1,
+  "integridad": "verificada",
+  "completo": false,
+  "cantidad_fuentes_esperadas": 9,
+  "cantidad_fuentes_verificadas": 9,
+  "cantidad_pendientes_procedencia": 1,
+  "categorias_adicionales": {
+    "integridad": "verificada",
+    "errores": [],
+    "categorias": [
+      {
+        "categoria": "auxiliares_cartograficos",
+        "integridad": "verificada",
+        "errores": [],
+        "cantidad_archivos": 15,
+        "bytes_verificados": 39140678,
+        "cantidad_originales_cartograficos": 3,
+        "bytes_originales_cartograficos_verificados": 38764515
+      },
+      {
+        "categoria": "sinteticos",
+        "integridad": "verificada",
+        "errores": [],
+        "cantidad_archivos": 20,
+        "bytes_verificados": 223068,
+        "cantidad_originales_cartograficos": 0,
+        "bytes_originales_cartograficos_verificados": 0
+      }
+    ],
+    "cantidad_archivos": 35,
+    "bytes_verificados": 39363746,
+    "cantidad_originales_cartograficos": 3,
+    "bytes_originales_cartograficos_verificados": 38764515
+  },
+  "errores": [],
+  "originales_pendientes": [],
+  "fuentes": [
+    {
+      "id": "shcp_ef2020",
+      "integridad": "verificado",
+      "errores": [],
+      "pendientes_procedencia": [],
+      "evidencias": [
+        {
+          "tipo": "registro_recuperacion_y_comprobacion_de_originales",
+          "ruta": "evidencias/descargas_originales.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "pagina_observada",
+          "ruta": "evidencias/shcp/entidades_federativas.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/shcp/entidades_federativas.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/shcp/portal.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/shcp/wayback_portal_confirmacion.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/shcp_ef2020.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/shcp_entidades.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "licencia_codigo_sin_extender_a_datos",
+          "ruta": "licencias/LICENSE_codigo_original.md",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/shcp_terminos.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/shcp_terminos.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_capturas_reales",
+          "ruta": "procedencia_web.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_archivos_web",
+          "ruta": "wayback.json",
+          "estado": "verificado"
+        }
+      ],
+      "reconstruido": "@cache/reconstruidos_validacion_20261113/shcp_ef2020/ef2020.zip"
+    },
+    {
+      "id": "shcp_ef2021",
+      "integridad": "verificado",
+      "errores": [],
+      "pendientes_procedencia": [],
+      "evidencias": [
+        {
+          "tipo": "registro_recuperacion_y_comprobacion_de_originales",
+          "ruta": "evidencias/descargas_originales.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "pagina_observada",
+          "ruta": "evidencias/shcp/entidades_federativas.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/shcp/entidades_federativas.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/shcp/portal.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/shcp/wayback_portal_confirmacion.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/shcp_ef2021.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/shcp_entidades.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "licencia_codigo_sin_extender_a_datos",
+          "ruta": "licencias/LICENSE_codigo_original.md",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/shcp_terminos.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/shcp_terminos.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_capturas_reales",
+          "ruta": "procedencia_web.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_archivos_web",
+          "ruta": "wayback.json",
+          "estado": "verificado"
+        }
+      ],
+      "reconstruido": "@cache/reconstruidos_validacion_20261113/shcp_ef2021/ef2021.zip"
+    },
+    {
+      "id": "shcp_ef2022",
+      "integridad": "verificado",
+      "errores": [],
+      "pendientes_procedencia": [],
+      "evidencias": [
+        {
+          "tipo": "registro_recuperacion_y_comprobacion_de_originales",
+          "ruta": "evidencias/descargas_originales.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "pagina_observada",
+          "ruta": "evidencias/shcp/entidades_federativas.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/shcp/entidades_federativas.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/shcp/portal.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/shcp/wayback_portal_confirmacion.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/shcp_ef2022.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/shcp_entidades.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "licencia_codigo_sin_extender_a_datos",
+          "ruta": "licencias/LICENSE_codigo_original.md",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/shcp_terminos.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/shcp_terminos.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_capturas_reales",
+          "ruta": "procedencia_web.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_archivos_web",
+          "ruta": "wayback.json",
+          "estado": "verificado"
+        }
+      ],
+      "reconstruido": "@cache/reconstruidos_validacion_20261113/shcp_ef2022/ef2022.zip"
+    },
+    {
+      "id": "shcp_ef2023",
+      "integridad": "verificado",
+      "errores": [],
+      "pendientes_procedencia": [],
+      "evidencias": [
+        {
+          "tipo": "registro_recuperacion_y_comprobacion_de_originales",
+          "ruta": "evidencias/descargas_originales.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "pagina_observada",
+          "ruta": "evidencias/shcp/entidades_federativas.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/shcp/entidades_federativas.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/shcp/portal.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/shcp/wayback_portal_confirmacion.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/shcp_ef2023.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/shcp_entidades.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "licencia_codigo_sin_extender_a_datos",
+          "ruta": "licencias/LICENSE_codigo_original.md",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/shcp_terminos.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/shcp_terminos.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_capturas_reales",
+          "ruta": "procedencia_web.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_archivos_web",
+          "ruta": "wayback.json",
+          "estado": "verificado"
+        }
+      ],
+      "reconstruido": "@cache/reconstruidos_validacion_20261113/shcp_ef2023/ef2023.zip"
+    },
+    {
+      "id": "shcp_ef2024",
+      "integridad": "verificado",
+      "errores": [],
+      "pendientes_procedencia": [],
+      "evidencias": [
+        {
+          "tipo": "registro_recuperacion_y_comprobacion_de_originales",
+          "ruta": "evidencias/descargas_originales.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "pagina_observada",
+          "ruta": "evidencias/shcp/entidades_federativas.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/shcp/entidades_federativas.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/shcp/portal.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/shcp/wayback_portal_confirmacion.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/shcp_ef2024.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/shcp_entidades.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "licencia_codigo_sin_extender_a_datos",
+          "ruta": "licencias/LICENSE_codigo_original.md",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/shcp_terminos.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/shcp_terminos.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_capturas_reales",
+          "ruta": "procedencia_web.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_archivos_web",
+          "ruta": "wayback.json",
+          "estado": "verificado"
+        }
+      ],
+      "reconstruido": "@cache/reconstruidos_validacion_20261113/shcp_ef2024/ef2024.zip"
+    },
+    {
+      "id": "shcp_ef2025",
+      "integridad": "verificado",
+      "errores": [],
+      "pendientes_procedencia": [],
+      "evidencias": [
+        {
+          "tipo": "registro_recuperacion_y_comprobacion_de_originales",
+          "ruta": "evidencias/descargas_originales.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "pagina_observada",
+          "ruta": "evidencias/shcp/entidades_federativas.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/shcp/entidades_federativas.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/shcp/portal.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/shcp/wayback_portal_confirmacion.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/shcp_ef2025.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/shcp_entidades.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "licencia_codigo_sin_extender_a_datos",
+          "ruta": "licencias/LICENSE_codigo_original.md",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/shcp_terminos.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/shcp_terminos.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_capturas_reales",
+          "ruta": "procedencia_web.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_archivos_web",
+          "ruta": "wayback.json",
+          "estado": "verificado"
+        }
+      ],
+      "reconstruido": "@cache/reconstruidos_validacion_20261113/shcp_ef2025/ef2025.zip"
+    },
+    {
+      "id": "inegi_iter2020",
+      "integridad": "verificado",
+      "errores": [],
+      "pendientes_procedencia": [],
+      "evidencias": [
+        {
+          "tipo": "registro_recuperacion_y_comprobacion_de_originales",
+          "ruta": "evidencias/descargas_originales.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "pagina_observada",
+          "ruta": "evidencias/inegi_iter2020/programa.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/inegi_iter2020/programa.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/inegi_iter2020/respaldo_previo.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/INEGI_terminos_libre_uso.pdf",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "licencia_codigo_sin_extender_a_datos",
+          "ruta": "licencias/LICENSE_codigo_original.md",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/inegi_terminos.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/inegi_terminos.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_capturas_reales",
+          "ruta": "procedencia_web.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_archivos_web",
+          "ruta": "wayback.json",
+          "estado": "verificado"
+        }
+      ],
+      "reconstruido": "@cache/reconstruidos_validacion_20261113/inegi_iter2020/iter_00_cpv2020_csv.zip"
+    },
+    {
+      "id": "inegi_cngmd2023",
+      "integridad": "verificado",
+      "errores": [],
+      "pendientes_procedencia": [
+        "Wayback: captura pendiente o no documentada"
+      ],
+      "evidencias": [
+        {
+          "tipo": "registro_recuperacion_y_comprobacion_de_originales",
+          "ruta": "evidencias/descargas_originales.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/inegi_cngmd2023/consulta_wayback_existente.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "pagina_observada",
+          "ruta": "evidencias/inegi_cngmd2023/programa.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/inegi_cngmd2023/programa.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/inegi_cngmd2023.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/inegi_cngmd_programa.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/INEGI_terminos_libre_uso.pdf",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "licencia_codigo_sin_extender_a_datos",
+          "ruta": "licencias/LICENSE_codigo_original.md",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/inegi_terminos.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/inegi_terminos.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_capturas_reales",
+          "ruta": "procedencia_web.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_archivos_web",
+          "ruta": "wayback.json",
+          "estado": "verificado"
+        }
+      ],
+      "reconstruido": "@cache/reconstruidos_validacion_20261113/inegi_cngmd2023/contrata_publica_cngmd2023_csv.zip"
+    },
+    {
+      "id": "coneval_irs2020",
+      "integridad": "verificado",
+      "errores": [],
+      "pendientes_procedencia": [],
+      "evidencias": [
+        {
+          "tipo": "pagina_observada",
+          "ruta": "evidencias/coneval_irs2020/dataset.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/coneval_irs2020/dataset.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "recuperacion_original_con_mismo_sha256",
+          "ruta": "evidencias/coneval_irs2020/recuperacion_original.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "pagina_observada",
+          "ruta": "evidencias/coneval_irs2020/recurso.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "evidencias/coneval_irs2020/recurso.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_recuperacion_y_comprobacion_de_originales",
+          "ruta": "evidencias/descargas_originales.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/coneval_dataset.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/coneval_irs2020.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/coneval_irs2020_descarga_actual.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "confirmacion_wayback_o_pendiente",
+          "ruta": "evidencias/wayback/coneval_recurso.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/CC_BY_4_0_legalcode.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "condiciones_de_uso_preservadas",
+          "ruta": "licencias/CC_BY_4_0_resumen.html",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "captura_real_edge",
+          "ruta": "licencias/CC_BY_4_0_resumen.jpg",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "licencia_codigo_sin_extender_a_datos",
+          "ruta": "licencias/LICENSE_codigo_original.md",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_capturas_reales",
+          "ruta": "procedencia_web.json",
+          "estado": "verificado"
+        },
+        {
+          "tipo": "registro_de_archivos_web",
+          "ruta": "wayback.json",
+          "estado": "verificado"
+        }
+      ],
+      "reconstruido": "@cache/reconstruidos_validacion_20261113/coneval_irs2020/irs_municipal_2020.csv"
+    }
+  ]
+}

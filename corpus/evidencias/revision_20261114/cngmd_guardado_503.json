@@ -1,0 +1,18 @@
+{
+  "id": "inegi_cngmd_programa",
+  "inicio_solicitud_utc": "2026-11-14T18:34:35.552Z",
+  "resultado_observado_antes_de_utc": "2026-11-14T18:35:09.740Z",
+  "url_solicitada": "https://www.inegi.org.mx/programas/cngmd/2023/",
+  "url_interfaz": "https://web.archive.org/save/https://www.inegi.org.mx/programas/cngmd/2023/",
+  "texto_observado": "The target server returned a service unavailable error for https://www.inegi.org.mx/programas/cngmd/2023/. (HTTP status=503)",
+  "resultado": "fallido",
+  "url_permanente": "",
+  "opciones": {
+    "save_also_in_my_web_archive": true,
+    "save_outlinks": false,
+    "save_error_pages": false,
+    "email_results": false
+  },
+  "intentos_en_esta_revision": 1,
+  "metodo": "Texto y estados de controles leídos en la sesión de Edge. No se exportó el perfil."
+}

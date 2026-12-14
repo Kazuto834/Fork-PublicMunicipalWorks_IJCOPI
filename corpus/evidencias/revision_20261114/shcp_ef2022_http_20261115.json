@@ -1,0 +1,47 @@
+{
+  "id": "shcp_ef2022",
+  "fuente_id": "shcp_ef2022",
+  "editor": "Secretaría de Hacienda y Crédito Público",
+  "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+  "url_solicitada": "https://web.archive.org/web/20261114034736id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+  "url_final": "https://web.archive.org/web/20230605153609id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+  "consulta_inicio_utc": "2026-11-15T08:10:52.130491+00:00",
+  "consulta_fin_utc": "2026-11-15T08:11:10.646600+00:00",
+  "consulta_fin_local": "2026-11-15T02:11:10.646600-06:00",
+  "fecha_captura_utc": "2023-06-05T15:36:09+00:00",
+  "fecha_captura_local": "2023-06-05T09:36:09-06:00",
+  "http_status": 200,
+  "bytes_esperados": 103837470,
+  "sha256_esperado": "812ce8960096c8c80e4a8b496e0bfd84779f28bb6dddda909318c195f7b54b56",
+  "bytes_recibidos": 91131578,
+  "sha256_recibido": "878f8aa911a3cc2ec0898391ff88928333ba279975241eea9738af74ac6c24a5",
+  "coincide_original": false,
+  "archivo_externo": "@cache/wayback_http_20261115/shcp_ef2022.download",
+  "resultado": "no_verificado",
+  "respuestas": [
+    {
+      "url": "https://web.archive.org/web/20261114034736id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+      "status": 302,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "content-length": "0",
+        "location": "https://web.archive.org/web/20230605153609id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip"
+      },
+      "curl_exit": 0,
+      "error": ""
+    },
+    {
+      "url": "https://web.archive.org/web/20230605153609id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2022/ef2022.zip",
+      "status": 200,
+      "headers": {
+        "content-type": "application/zip",
+        "content-length": "91131578",
+        "x-archive-orig-content-length": "91131578",
+        "memento-datetime": "Mon, 05 Jun 2023 15:36:09 GMT",
+        "x-archive-src": "SPNOUTLINKS-20230605153458-crawl900/SPNOUTLINKS-20230605153503-00874.warc.gz"
+      },
+      "curl_exit": 0,
+      "error": ""
+    }
+  ]
+}

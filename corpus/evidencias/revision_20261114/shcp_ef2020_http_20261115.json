@@ -1,0 +1,36 @@
+{
+  "id": "shcp_ef2020",
+  "fuente_id": "shcp_ef2020",
+  "editor": "Secretaría de Hacienda y Crédito Público",
+  "url_original": "https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2020/ef2020.zip",
+  "url_solicitada": "https://web.archive.org/web/20261114034730id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2020/ef2020.zip",
+  "url_final": "https://web.archive.org/web/20261114034730id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2020/ef2020.zip",
+  "consulta_inicio_utc": "2026-11-15T08:10:06.399098+00:00",
+  "consulta_fin_utc": "2026-11-15T08:10:37.125447+00:00",
+  "consulta_fin_local": "2026-11-15T02:10:37.125447-06:00",
+  "fecha_captura_utc": "2026-11-14T03:47:30+00:00",
+  "fecha_captura_local": "2026-11-13T21:47:30-06:00",
+  "http_status": 200,
+  "bytes_esperados": 213950594,
+  "sha256_esperado": "bbbe4792bacad3d34067bfd9396d345fa9b1a7be1011d280d72dfcbc0e3e9bbc",
+  "bytes_recibidos": 213950594,
+  "sha256_recibido": "bbbe4792bacad3d34067bfd9396d345fa9b1a7be1011d280d72dfcbc0e3e9bbc",
+  "coincide_original": true,
+  "archivo_externo": "@cache/wayback_http_20261115/shcp_ef2020.download",
+  "resultado": "verificado",
+  "respuestas": [
+    {
+      "url": "https://web.archive.org/web/20261114034730id_/https://www.transparenciapresupuestaria.gob.mx/work/models/PTP/DatosAbiertos/Entidades_Federativas/2020/ef2020.zip",
+      "status": 200,
+      "headers": {
+        "content-type": "application/zip",
+        "content-length": "213950594",
+        "x-archive-orig-content-length": "213950594",
+        "memento-datetime": "Sat, 14 Nov 2026 03:47:30 GMT",
+        "x-archive-src": "spn2-20261114090532/spn2-20261114033249-wwwb-spn38.us.archive.org-8000.warc.gz"
+      },
+      "curl_exit": 0,
+      "error": ""
+    }
+  ]
+}

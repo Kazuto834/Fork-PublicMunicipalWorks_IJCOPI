@@ -1,0 +1,8 @@
+{
+  "consulta_utc": "2026-11-16T04:49:27.930Z",
+  "tablas": [
+    "URL\n\t\nMIME Type\n\t\nFrom\n\t\nTo\n\t\nCaptures\n\t\nDuplicates\n\t\nUniques\n\n\n\nLoading may take a while for large sites."
+  ],
+  "url": "https://web.archive.org/web/*/https://www.datos.gob.mx/datatables/ajax/8f69861c-8422-4e68-8543-fb932062eab4*",
+  "resultado": "La vista de URLs mantiene el aviso Loading may take a while; no confirma una ausencia absoluta."
+}

@@ -1,0 +1,13 @@
+# Auxiliares cartograficos realmente utilizados
+
+Respaldo separado de los registros oficiales del lago. `datos/mexico.json` es la copia local compacta preexistente que utiliza el sitio: contorno de Mexico, limites y 32 rotulos estatales de Natural Earth 5.1.2. Se copio byte por byte; no se volvio a generar.
+
+`original_inputs/` conserva exactamente los tres GeoJSON de Natural Earth 5.1.2 fijados y realmente usados por `lakehouse/etl/mapa_base.py`: paises (13,287,234 bytes), lineas estatales/provinciales (21,092,537 bytes) y puntos de rotulo (4,384,744 bytes). Se recuperaron de las tres URL declaradas por el generador, con validacion TLS normal, y se comprobaron sus tamanos y SHA-256 fijados. No se descargaron otras capas ni teselas. Aunque los originales tienen cobertura mundial, son los insumos exactos de los que el generador selecciona Mexico.
+
+Los archivos de paises y rotulos se conservan enteros. El de lineas se guarda en dos fragmentos binarios `.part001` (20,000,000 bytes) y `.part002` (1,092,537 bytes), sin compresion ni cambio de contenido. `inventario.json` declara el orden en `originales_cartograficos`; el verificador concatena por streaming y comprueba el tamano y SHA-256 del original sin crear archivos. Los tres originales completos permanecen tambien en la cache externa indicada en `procedencia.json`. La verificacion portable no necesita esa cache.
+
+`fuentes/` conserva el generador, sus rutas originales y el modulo consumidor, que incluye otro respaldo minimo incrustado y las atribuciones de proveedores. `procedencia.json` registra los pins, los resultados de recuperacion HTTP y la representacion de cada original. No se presenta el derivado compacto como si fuera el original.
+
+La pagina oficial de [terminos de uso de Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) declara sus datos de dominio publico e identifica como autores principales a Tom Patterson y Nathaniel Vaughn Kelso. `creditos/natural_earth_terminos.html` conserva el DOM renderizado y `creditos/natural_earth_terminos.jpg` la captura real de la pagina visitada en Microsoft Edge, copiados sin cambios de las evidencias del corpus. Esa declaracion coincide con el activo, el generador y el README originales conservados. El codigo mantiene la licencia MIT y los creditos de Uriel Gonzalez Casiano, Marco Tulio Maldonado Mejia y Gabriel Hurtado Aviles, con su ortografia original en `creditos/LICENSE_original.md`. Tambien se conserva la licencia BSD de Leaflet como contexto del visor.
+
+`inventario.json` da tamano, SHA-256, fuente y funcion de cada archivo. Las copias mantienen los bytes originales; los fragmentos son segmentos exactos del original mayor. Este respaldo no altera el sitio ni agrega fuentes oficiales al universo del lago.
